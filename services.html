@@ -164,9 +164,13 @@
 
   <!-- ====== Banner Section Start -->
   <div class="relative z-10 overflow-hidden min-h-[200px] flex items-center">
-    <!-- Gambar background -->
-    <img src="assets/images/hero/hero-image.jpg" alt="About Us banner"
-      class="absolute inset-0 w-full h-full object-cover" />
+    <!-- Gambar siang (light mode) -->
+    <img src="assets/images/hero/hero-image-day.jpg" alt="Hero banner"
+      class="absolute inset-0 w-full h-full object-cover dark:hidden" />
+
+    <!-- Gambar malam (dark mode) -->
+    <img src="assets/images/hero/hero-image-night.jpg" alt="Hero banner"
+      class="absolute inset-0 hidden h-full w-full object-cover dark:block" />
 
     <!-- Overlay bawah -->
     <div class="absolute inset-0 bg-linear-to-t from-black/80 via-black/30 to-transparent"></div>
@@ -221,18 +225,18 @@
         <!-- Sidebar kiri -->
         <div class="mb-8 w-full px-4 lg:mb-0 lg:w-1/4">
           <div class="lg:sticky lg:top-[100px]">
+
             <div id="sidebar-menu"
-              class="relative flex flex-row gap-2 overflow-x-auto rounded-3xl border border-stroke bg-white p-2 dark:border-dark-3 dark:bg-dark-2 lg:flex-col lg:gap-0 lg:overflow-visible">
+              class="relative flex flex-col gap-0 rounded-3xl border border-stroke bg-white p-2 dark:border-dark-3 dark:bg-dark-2">
               <h4 class="mb-4 mt-4 px-4 text-sm font-bold uppercase tracking-wide text-body-color dark:text-dark-6">
                 Layanan Kami
               </h4>
-
-              <span id="menu-indicator"
-                class="absolute left-0 hidden w-full border-l-[3px] border-primary bg-gradient-to-r from-primary/10 via-primary/5 to-transparent transition-all duration-300 ease-out lg:block"
+              <span id="menu-indicator-bg"
+                class="absolute left-0 w-full bg-gradient-to-r from-primary/10 via-primary/5 to-transparent transition-all duration-300 ease-out"
                 style="top: 0; height: 0;"></span>
 
               <span id="menu-indicator-bar"
-                class="absolute left-1 hidden w-[4px] rounded-full bg-primary transition-all duration-300 ease-out lg:block"
+                class="absolute left-0 w-[4px] rounded-r-full bg-primary transition-all duration-300 ease-out"
                 style="top: 0; height: 0;"></span>
 
               <button type="button" data-tab-target="tab-1"
@@ -293,6 +297,8 @@
                 </svg>
                 <span>Logistics and Manufacture</span>
               </button>
+
+              
             </div>
           </div>
         </div>
@@ -306,7 +312,7 @@
                   <div class="mb-12 max-w-[540px] lg:mb-0">
                     <h2
                       class="mb-5 text-3xl font-bold leading-tight text-dark dark:text-white sm:text-[40px] sm:leading-[1.2]">
-                      Facility & Property Management
+                      Perisai Teknologi Bangsa
                     </h2>
                     <p class="mb-10 text-base leading-relaxed text-body-color dark:text-dark-6">
                       PT Rumah Perisai Indonesia (RPI) adalah holding company yang lahir dari satu tujuan sederhana
@@ -344,19 +350,26 @@
       </div>
     </div>
   </section>
-  <!-- ====== Sidebar Tabs Section End ====== -->
 
   <script>
     const sidebarMenu = document.getElementById("sidebar-menu");
-    const menuIndicator = document.getElementById("menu-indicator");
+    const menuIndicatorBg = document.getElementById("menu-indicator-bg");
+    const menuIndicatorBar = document.getElementById("menu-indicator-bar");
     const menuButtons = sidebarMenu.querySelectorAll(".tab-btn");
     const Panels = document.querySelectorAll(".tab-panel");
 
     function moveIndicatorTo(button) {
       const menuRect = sidebarMenu.getBoundingClientRect();
       const btnRect = button.getBoundingClientRect();
-      menuIndicator.style.top = (btnRect.top - menuRect.top) + "px";
-      menuIndicator.style.height = btnRect.height + "px";
+      const top = btnRect.top - menuRect.top;
+      const height = btnRect.height;
+
+      menuIndicatorBg.style.top = top + "px";
+      menuIndicatorBg.style.height = height + "px";
+
+      const barInset = 6;
+      menuIndicatorBar.style.top = (top + barInset) + "px";
+      menuIndicatorBar.style.height = (height - barInset * 2) + "px";
     }
 
     function setIndicatorToActive() {

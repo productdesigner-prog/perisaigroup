@@ -22,11 +22,11 @@
 
 <body>
   <!-- ====== Navbar Section Start -->
-  <div class="absolute top-0 left-0 z-40 flex items-center w-full bg-transparent ud-header">
+  <div class="absolute top-0 left-0 z-40 flex min-h-[80px] items-center w-full bg-transparent ud-header">
     <div class="container px-4 mx-auto">
       <div class="relative flex items-center justify-between -mx-4">
         <div class="max-w-full px-4 w-60">
-          <a href="index.html" class="block w-full py-5 navbar-logo">
+          <a href="index.html" class="block w-full py-8 navbar-logo">
             <img src="assets/images/logo/logo-white.svg" alt="logo" class="w-full header-logo" />
           </a>
         </div>
@@ -70,6 +70,10 @@
                     <a href="#demography"
                       class="block rounded-sm px-4 py-[10px] text-sm text-body-color hover:text-primary dark:text-dark-6 dark:hover:text-primary">
                       Demography
+                    </a>
+                    <a href="vision-mission.html"
+                      class="block rounded-sm px-4 py-[10px] text-sm text-body-color hover:text-primary dark:text-dark-6 dark:hover:text-primary">
+                      Vision & Mission
                     </a>
                   </div>
                 </li>
@@ -167,10 +171,14 @@
 
   <!-- ====== Hero Section Start -->
   <div id="home" class="relative overflow-hidden bg-primary min-h-screen flex items-center">
-    <!-- Gambar sebagai background, isi penuh container -->
-    <img src="assets/images/hero/hero-image.jpg" alt="Hero banner"
-      class="absolute inset-0 w-full h-full object-cover" />
 
+    <!-- Gambar siang (light mode) -->
+    <img src="assets/images/hero/hero-image-day.jpg" alt="Hero banner"
+      class="absolute inset-0 w-full h-full object-cover dark:hidden" />
+
+    <!-- Gambar malam (dark mode) -->
+    <img src="assets/images/hero/hero-image-night.jpg" alt="Hero banner"
+      class="absolute inset-0 hidden h-full w-full object-cover dark:block" />
     <!-- Overlay bawah -->
     <div class="absolute inset-0 bg-linear-to-t from-black/80 via-black/30 to-transparent"></div>
 
@@ -184,7 +192,7 @@
           <div class="w-full px-4">
             <div class="hero-content wow fadeInUp mx-auto max-w-[880px] text-center" data-wow-delay=".2s">
               <h2
-                class="mb-6 min-h-[80px] text-4xl font-bold leading-snug text-white sm:min-h-[100px] sm:text-4xl sm:leading-snug lg:min-h-[130px] lg:text-6xl lg:leading-[1.2]">
+                class="mb-6 min-h-[80px] text-5xl font-bold leading-snug text-white sm:min-h-[100px] sm:text-4xl sm:leading-snug lg:min-h-[130px] lg:text-6xl lg:leading-[1.2]">
                 <span id="fade-text" class="fade-text-active"></span>
               </h2>
             </div>
@@ -213,7 +221,7 @@
 
 
   <!-- ====== Stats Section Start ====== -->
-  <section class="pb-8 dark:bg-dark lg:pb-[70px] lg:pt-[80px]">
+  <section class="dark:bg-dark lg:pb-[80px] lg:pt-[80px] pb-16 pt-16">
     <div class="container px-4 mx-auto">
       <div class="flex flex-wrap -mx-4">
         <!-- Card 1 -->
@@ -310,160 +318,239 @@
 
 
   <!-- ====== About Section Start -->
-  <section id="about" class="relative z-0 overflow-hidden pb-8 pt-20 lg:pb-[70px] lg:pt-[70px]">
-    <!-- Background image -->
-    <div class="absolute inset-0 z-0">
+<section id="about" class="relative overflow-hidden bg-dark py-20 lg:py-[100px]">
+
+ <div class="absolute inset-0 z-0">
       <img src="./assets/images/about/about-image-01.jpg" alt="about background"
         class="h-full w-full object-cover object-center" />
       <!-- Overlay gelap supaya teks tetap terbaca -->
       <div class="absolute inset-0 bg-dark/80"></div>
     </div>
 
-    <div class="container relative z-10 px-4 mx-auto">
-      <div class="wow fadeInUp" data-wow-delay=".2s">
-        <div class="flex flex-wrap items-start -mx-4">
+  <div class="container relative z-10 px-4 mx-auto">
+    <div class="wow fadeInUp mx-auto mb-16 max-w-[600px] text-center" data-wow-delay=".1s">
+      <span class="mb-2 block text-lg font-semibold text-primary">
+        Nilai-Nilai Kami
+      </span>
+      <h2 class="text-3xl font-bold leading-tight text-white sm:text-[40px] sm:leading-[1.2]">
+        Filosofi di Balik PERISAI
+      </h2>
+    </div>
 
-          <!-- Kolom kiri: Company Overview -->
-          <div class="mb-12 w-full px-4 lg:mb-0 lg:w-1/2">
-            <h2 class="mb-5 text-3xl font-bold leading-tight text-white sm:text-[40px] sm:leading-[1.2]">
-              Company Overview
-            </h2>
-            <p class="mb-10 text-base leading-relaxed text-white/80">
-              PT Rumah Perisai Indonesia (RPI) adalah holding company yang lahir dari satu tujuan sederhana namun
-              bermakna: menciptakan ekosistem yang melindungi hak masyarakat untuk bekerja, melindungi bisnis agar
-              bisa tumbuh berkelanjutan, dan melindungi nilai-nilai yang membuat sebuah organisasi layak dipercaya.
-              Berdiri sejak 2025, RPI menaungi lima anak perusahaan yang bergerak di sektor Human Capital, Teknologi
-              Digital, Industri Kreatif, dan Food & Beverage.
-              <br />
-              <br />
-              Setiap entitas dirancang untuk saling melengkapi menghadirkan solusi end-to-end yang tidak hanya
-              menjawab kebutuhan bisnis klien, tetapi turut membuka lapangan kerja dan mendorong pertumbuhan ekonomi
-              yang inklusif.
-              Di Perisai Group, kami tidak hanya membangun bisnis. Kami membangun ekosistem satu ekosistem, berbagai
-              solusi, satu tujuan bersama.
-            </p>
+    <div class="flex flex-wrap items-start justify-center gap-x-4 gap-y-14 sm:gap-x-6 lg:gap-x-8">
 
-
+      <!-- P -->
+      <div class="perisai-item group flex flex-col items-center">
+        <span class="perisai-letter">P</span>
+        <span class="perisai-dot"></span>
+        <span class="perisai-line transition-all duration-500 group-hover:h-[46px]"></span>
+        <div class="perisai-card rounded-2xl border border-white/20 bg-white/10 p-4 backdrop-blur-md transition-all duration-500 group-hover:-translate-y-2 group-hover:scale-[1.06] group-hover:shadow-2xl">
+          <div class="perisai-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L4 6V11C4 16 7.5 20.5 12 22C16.5 20.5 20 16 20 11V6L12 2Z" stroke="white" stroke-width="1.8" fill="none"/>
+            </svg>
           </div>
-
-          <!-- Kolom kanan: Visi & Misi -->
-          <div class="w-full px-4 lg:w-1/2">
-            <div class="rounded-3xl border border-white/20 bg-white/10 p-8 backdrop-blur-md sm:p-10">
-              <div class="mb-8">
-                <span class="mb-2 block text-lg font-semibold uppercase tracking-wider text-white/70">
-                  Visi
-                </span>
-                <p class="text-md font-semibold leading-relaxed text-white sm:text-md">
-                  Menjadi pilar utama solusi BPO berbasis teknologi tinggi yang memberikan kepastian perlindungan
-                  operasional dan akurasi performa demi pertumbuhan bisnis masa depan
-                </p>
-              </div>
-
-              <div class="border-t border-white/20 pt-8">
-                <span class="mb-4 block text-lg font-semibold uppercase tracking-wider text-white/70">
-                  Misi
-                </span>
-
-                <!-- DIS Badge -->
-                <div class="mb-8 flex items-center gap-2 rounded-xl bg-white p-2 sm:p-4">
-                  <div class="flex flex-shrink-0 items-center text-4xl font-extrabold tracking-tight sm:text-5xl">
-                    <span class="text-dark">D</span>
-                    <span class="text-primary">I</span>
-                    <span class="text-dark">S</span>
-                  </div>
-                  <div class="h-12 w-px flex-shrink-0 bg-stroke sm:h-14"></div>
-                  <p class="text-sm leading-relaxed text-body-color sm:text-base">
-                    <span class="font-bold text-dark">DIS</span> adalah filosofi kami untuk
-                    <span class="font-bold text-dark">melindungi, berinovasi</span>,
-                    dan membangun ekosistem bisnis yang
-                    <span class="font-bold text-dark">keberlanjutan</span>.
-                  </p>
-                </div>
-
-                <ul class="flex flex-col gap-4">
-                  <div class="flex items-start gap-5">
-                    <div
-                      class="flex h-[60px] w-[60px] flex-shrink-0 items-center justify-center rounded-full bg-primary/10">
-                      <svg class="shrink-0" width="36" height="36" viewBox="0 0 24 24" fill="none"
-                        xmlns="http://www.w3.org/2000/svg">
-                        <path d="M12 2L20 5V11C20 16 16.5 20.5 12 22C7.5 20.5 4 16 4 11V5L12 2Z" stroke="#3758F9"
-                          stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-                        <path d="M9 11.5L11 13.5L15.5 9" stroke="#3758F9" stroke-width="1.8" stroke-linecap="round"
-                          stroke-linejoin="round" />
-                      </svg>
-                    </div>
-                    <div>
-                      <h4 class="mb-1 text-lg font-bold text-primary">
-                        DEFEND
-                      </h4>
-                      <p class="text-sm leading-relaxed text-body-color text-white/90">
-                        Mengamankan kontinuitas bisnis klien dari hulu ke hilir melalui penyediaan talenta tangguh
-                        (Operator, Kurir, Cleaning, Security, hingga Support Office) yang terkelola secara terpadu,
-                        didukung tata kelola, kepatuhan hukum dan ketenagakerjaan, serta mitigasi risiko yang adaptif
-                        terhadap perkembangan regulasi.
-                      </p>
-                    </div>
-                  </div>
-                  <div class="flex items-start gap-5">
-                    <div
-                      class="flex h-[60px] w-[60px] flex-shrink-0 items-center justify-center rounded-full bg-primary/10">
-                      <svg class="shrink-0" width="36" height="36" viewBox="0 0 24 24" fill="none"
-                        xmlns="http://www.w3.org/2000/svg">
-                        <path
-                          d="M9 18H15M10 21H14M12 3C8.5 3 6 5.5 6 9C6 11.2 7.2 12.9 8.5 14C9 14.4 9.5 15.1 9.5 16H14.5C14.5 15.1 15 14.4 15.5 14C16.8 12.9 18 11.2 18 9C18 5.5 15.5 3 12 3Z"
-                          stroke="#3758F9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-                        <path d="M12 0.5V1.5" stroke="#3758F9" stroke-width="1.8" stroke-linecap="round" />
-                        <path d="M3 9H4" stroke="#3758F9" stroke-width="1.8" stroke-linecap="round" />
-                        <path d="M20 9H21" stroke="#3758F9" stroke-width="1.8" stroke-linecap="round" />
-                      </svg>
-                    </div>
-                    <div>
-                      <h4 class="mb-1 text-lg font-bold text-primary">
-                        INNOVATE
-                      </h4>
-                      <p class="text-sm leading-relaxed text-body-color text-white/90">
-                        Mentransformasi manajemen SDM tradisional dengan integrasi high technology: menghadirkan
-                        ekosistem rekrutmen berbasis IT yang presisi, sistem absensi real-time, serta Performance
-                        Dashboard berbasis KPI dan Output-Based yang transparan.
-                      </p>
-                    </div>
-                  </div>
-                  <div class="flex items-start gap-5">
-                    <div
-                      class="flex h-[60px] w-[60px] flex-shrink-0 items-center justify-center rounded-full bg-primary/10">
-                      <svg class="shrink-0" width="36" height="36" viewBox="0 0 24 24" fill="none"
-                        xmlns="http://www.w3.org/2000/svg">
-                        <path d="M20 4C11 4 4 11 4 20C13 20 20 13 20 4Z" stroke="#3758F9" stroke-width="1.8"
-                          stroke-linecap="round" stroke-linejoin="round" />
-                        <path d="M11 13L4 20" stroke="#3758F9" stroke-width="1.8" stroke-linecap="round"
-                          stroke-linejoin="round" />
-                      </svg>
-                    </div>
-                    <div>
-                      <h4 class="mb-1 text-lg font-bold text-primary">
-                        SUSTAIN
-                      </h4>
-                      <p class="text-sm leading-relaxed text-body-color text-white/90">
-                        Membangun kemitraan jangka panjang yang adaptif dan saling menguntungkan, dengan tetap menjaga
-                        kesejahteraan serta perlindungan bagi para pekerja sebagai aset utama penggerak produktivitas.
-                      </p>
-                    </div>
-                  </div>
-                </ul>
-              </div>
-            </div>
-          </div>
-
+          <p class="perisai-title">Professionalism</p>
+          <p class="perisai-subtitle">Kerja dengan standar terbaik</p>
         </div>
       </div>
-      <!-- <div class="flex justify-center">
-      <a href="about.html"
-        class="inline-flex items-center justify-center py-3 text-base font-medium text-center text-white border rounded-full border-primary bg-primary px-7 hover:border-blue-dark hover:bg-blue-dark">
-        Know More
-      </a>
-    </div> -->
+
+      <!-- E -->
+      <div class="perisai-item group flex flex-col items-center">
+        <span class="perisai-letter">E</span>
+        <span class="perisai-dot"></span>
+        <span class="perisai-line transition-all duration-500 group-hover:h-[46px]"></span>
+        <div class="perisai-card rounded-2xl border border-white/20 bg-white/10 p-4 backdrop-blur-md transition-all duration-500 group-hover:-translate-y-2 group-hover:scale-[1.06] group-hover:shadow-2xl">
+          <div class="perisai-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L14.5 8.5L21 9.3L16.2 13.8L17.5 20.3L12 17L6.5 20.3L7.8 13.8L3 9.3L9.5 8.5L12 2Z" stroke="white" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+          <p class="perisai-title">Excellence</p>
+          <p class="perisai-subtitle">Selalu memberi yang terbaik</p>
+        </div>
+      </div>
+
+      <!-- R -->
+      <div class="perisai-item group flex flex-col items-center">
+        <span class="perisai-letter">R</span>
+        <span class="perisai-dot"></span>
+        <span class="perisai-line transition-all duration-500 group-hover:h-[46px]"></span>
+        <div class="perisai-card rounded-2xl border border-white/20 bg-white/10 p-4 backdrop-blur-md transition-all duration-500 group-hover:-translate-y-2 group-hover:scale-[1.06] group-hover:shadow-2xl">
+          <div class="perisai-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 12L11 14L15 10" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="12" cy="12" r="9" stroke="white" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+          <p class="perisai-title">Responsibility</p>
+          <p class="perisai-subtitle">Bertanggung jawab penuh</p>
+        </div>
+      </div>
+
+      <!-- I -->
+      <div class="perisai-item group flex flex-col items-center">
+        <span class="perisai-letter">I</span>
+        <span class="perisai-dot"></span>
+        <span class="perisai-line transition-all duration-500 group-hover:h-[46px]"></span>
+        <div class="perisai-card rounded-2xl border border-white/20 bg-white/10 p-4 backdrop-blur-md transition-all duration-500 group-hover:-translate-y-2 group-hover:scale-[1.06] group-hover:shadow-2xl">
+          <div class="perisai-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L4 6V11C4 16 7.5 20.5 12 22C16.5 20.5 20 16 20 11V6L12 2Z" stroke="white" stroke-width="1.5" fill="none"/>
+              <path d="M12 8V13" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="12" cy="16" r="0.8" fill="white"/>
+            </svg>
+          </div>
+          <p class="perisai-title">Integrity</p>
+          <p class="perisai-subtitle">Jujur dalam setiap langkah</p>
+        </div>
+      </div>
+
+      <!-- S -->
+      <div class="perisai-item group flex flex-col items-center">
+        <span class="perisai-letter">S</span>
+        <span class="perisai-dot"></span>
+        <span class="perisai-line transition-all duration-500 group-hover:h-[46px]"></span>
+        <div class="perisai-card rounded-2xl border border-white/20 bg-white/10 p-4 backdrop-blur-md transition-all duration-500 group-hover:-translate-y-2 group-hover:scale-[1.06] group-hover:shadow-2xl">
+          <div class="perisai-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="8" cy="9" r="3" stroke="white" stroke-width="1.5" fill="none"/>
+              <circle cx="16" cy="9" r="3" stroke="white" stroke-width="1.5" fill="none"/>
+              <path d="M3 20C3 16.5 5.5 14 8 14C9.2 14 10.3 14.4 11.2 15.1" stroke="white" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+              <path d="M21 20C21 16.5 18.5 14 16 14C14.8 14 13.7 14.4 12.8 15.1" stroke="white" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+            </svg>
+          </div>
+          <p class="perisai-title">Synergy</p>
+          <p class="perisai-subtitle">Kolaborasi menciptakan nilai</p>
+        </div>
+      </div>
+
+      <!-- A -->
+      <div class="perisai-item group flex flex-col items-center">
+        <span class="perisai-letter">A</span>
+        <span class="perisai-dot"></span>
+        <span class="perisai-line transition-all duration-500 group-hover:h-[46px]"></span>
+        <div class="perisai-card rounded-2xl border border-white/20 bg-white/10 p-4 backdrop-blur-md transition-all duration-500 group-hover:-translate-y-2 group-hover:scale-[1.06] group-hover:shadow-2xl">
+          <div class="perisai-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M13 2L3 14H11L10 22L21 9H13L13 2Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="none"/>
+            </svg>
+          </div>
+          <p class="perisai-title">Agility</p>
+          <p class="perisai-subtitle">Cepat beradaptasi & responsif</p>
+        </div>
+      </div>
+
+      <!-- I -->
+      <div class="perisai-item group flex flex-col items-center">
+        <span class="perisai-letter">I</span>
+        <span class="perisai-dot"></span>
+        <span class="perisai-line transition-all duration-500 group-hover:h-[46px]"></span>
+        <div class="perisai-card rounded-2xl border border-white/20 bg-white/10 p-4 backdrop-blur-md transition-all duration-500 group-hover:-translate-y-2 group-hover:scale-[1.06] group-hover:shadow-2xl">
+          <div class="perisai-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="9" r="6" stroke="white" stroke-width="1.5" fill="none"/>
+              <path d="M9 21H15M10 18H14" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="perisai-title">Innovation</p>
+          <p class="perisai-subtitle">Terus berinovasi & berkembang</p>
+        </div>
+      </div>
+
     </div>
-  </section>
+  </div>
+</section>
+<!-- ====== Brand Values / PERISAI Section End ====== -->
+
+<style>
+  .perisai-letter {
+    font-size: 80px;
+    font-weight: 800;
+    line-height: 1;
+    color: white;
+  }
+
+  .perisai-dot {
+    margin-top: 10px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: white;
+    transition: background-color 0.3s ease;
+  }
+  .group:hover .perisai-dot {
+    background-color: var(--color-primary);
+  }
+
+  .perisai-line {
+    width: 2px;
+    height: 30px;
+    background-color: rgba(255, 255, 255, 0.4);
+    display: block;
+    transition: background-color 0.3s ease;
+  }
+  .group:hover .perisai-line {
+    background-color: var(--color-primary);
+  }
+
+  .perisai-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 150px;
+    min-height: 190px;
+    padding: 24px 16px 20px;
+    cursor: pointer;
+  }
+
+  .perisai-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.15);
+    margin-bottom: 14px;
+    transition: background-color 0.3s ease;
+  }
+  .perisai-icon svg {
+    width: 22px;
+    height: 22px;
+  }
+  .group:hover .perisai-icon {
+    background-color: var(--color-primary);
+  }
+
+  .perisai-title {
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 8px;
+    white-space: nowrap;
+  }
+
+  .perisai-subtitle {
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  @media (max-width: 639px) {
+    .perisai-letter { font-size: 40px; }
+    .perisai-card { width: 130px; min-height: 180px; }
+  }
+</style>
+
+
+
+  
 
 
 

@@ -19,7 +19,7 @@
 
 <body>
   <!-- ====== Navbar Section Start -->
-  <div class="absolute top-0 left-0 z-40 flex items-center w-full bg-transparent ud-header">
+  <div class="absolute top-0 left-0 z-40 flex min-h-[80px] items-center w-full bg-transparent ud-header">
     <div class="container px-4 mx-auto">
       <div class="relative flex items-center justify-between -mx-4">
         <div class="max-w-full px-4 w-60">
@@ -164,9 +164,14 @@
 
   <!-- ====== Banner Section Start -->
   <div class="relative z-10 overflow-hidden min-h-[200px] flex items-center">
-    <!-- Gambar background -->
-    <img src="assets/images/hero/hero-image.jpg" alt="About Us banner"
-      class="absolute inset-0 w-full h-full object-cover" />
+    
+    <!-- Gambar siang (light mode) -->
+    <img src="assets/images/hero/hero-image-day.jpg" alt="Hero banner"
+      class="absolute inset-0 w-full h-full object-cover dark:hidden" />
+
+    <!-- Gambar malam (dark mode) -->
+    <img src="assets/images/hero/hero-image-night.jpg" alt="Hero banner"
+      class="absolute inset-0 hidden h-full w-full object-cover dark:block" />
 
     <!-- Overlay bawah -->
     <div class="absolute inset-0 bg-linear-to-t from-black/80 via-black/30 to-transparent"></div>
@@ -221,18 +226,18 @@
         <!-- Sidebar kiri -->
         <div class="mb-8 w-full px-4 lg:mb-0 lg:w-1/4">
           <div class="lg:sticky lg:top-[100px]">
+
             <div id="sidebar-menu"
-              class="relative flex flex-row gap-2 overflow-x-auto rounded-3xl border border-stroke bg-white p-2 dark:border-dark-3 dark:bg-dark-2 lg:flex-col lg:gap-0 lg:overflow-visible">
+              class="relative flex flex-col gap-0 rounded-3xl border border-stroke bg-white p-2 dark:border-dark-3 dark:bg-dark-2">
               <h4 class="mb-4 mt-4 px-4 text-sm font-bold uppercase tracking-wide text-body-color dark:text-dark-6">
                 Business Unit Kami
               </h4>
-
-              <span id="menu-indicator"
-                class="absolute left-0 hidden w-full border-l-[3px] border-primary bg-gradient-to-r from-primary/10 via-primary/5 to-transparent transition-all duration-300 ease-out lg:block"
+              <span id="menu-indicator-bg"
+                class="absolute left-0 w-full bg-gradient-to-r from-primary/10 via-primary/5 to-transparent transition-all duration-300 ease-out"
                 style="top: 0; height: 0;"></span>
 
               <span id="menu-indicator-bar"
-                class="absolute left-1 hidden w-[4px] rounded-full bg-primary transition-all duration-300 ease-out lg:block"
+                class="absolute left-0 w-[4px] rounded-r-full bg-primary transition-all duration-300 ease-out"
                 style="top: 0; height: 0;"></span>
 
               <button type="button" data-tab-target="tab-1"
@@ -242,8 +247,6 @@
                     d="M18.888 2.33325H9.11134C4.86467 2.33325 2.33301 4.86492 2.33301 9.11159V18.8766C2.33301 23.1349 4.86467 25.6666 9.11134 25.6666H18.8763C23.123 25.6666 25.6547 23.1349 25.6547 18.8883V9.11159C25.6663 4.86492 23.1347 2.33325 18.888 2.33325ZM11.818 16.9166C12.1563 17.2549 12.1563 17.8149 11.818 18.1533C11.643 18.3283 11.4213 18.4099 11.1997 18.4099C10.978 18.4099 10.7563 18.3283 10.5813 18.1533L7.67634 15.2483C6.98801 14.5599 6.98801 13.4516 7.67634 12.7633L10.5813 9.85825C10.9197 9.51992 11.4797 9.51992 11.818 9.85825C12.1563 10.1966 12.1563 10.7566 11.818 11.0949L8.91301 13.9999L11.818 16.9166ZM20.323 15.2366L17.418 18.1416C17.243 18.3166 17.0213 18.3983 16.7997 18.3983C16.578 18.3983 16.3563 18.3166 16.1813 18.1416C15.843 17.8033 15.843 17.2433 16.1813 16.9049L19.0863 13.9999L16.1813 11.0833C15.843 10.7449 15.843 10.1849 16.1813 9.84659C16.5197 9.50825 17.0797 9.50825 17.418 9.84659L20.323 12.7516C21.0113 13.4399 21.0113 14.5599 20.323 15.2366Z"
                     fill="var(--color-primary)" />
                 </svg>
-
-
                 <span>Perisai Teknologi Bangsa</span>
               </button>
 
@@ -254,7 +257,6 @@
                     d="M13.9645 2.33325C7.52452 2.33325 2.29785 7.55992 2.29785 13.9999C2.29785 20.4399 7.52452 25.6666 13.9645 25.6666C20.4045 25.6666 25.6312 20.4399 25.6312 13.9999C25.6312 7.55992 20.4162 2.33325 13.9645 2.33325ZM17.4645 16.6016L14.0812 18.5499C13.6612 18.7949 13.1945 18.9116 12.7395 18.9116C12.2729 18.9116 11.8179 18.7949 11.3979 18.5499C10.5579 18.0599 10.0562 17.1966 10.0562 16.2166V12.3083C10.0562 11.3399 10.5579 10.4649 11.3979 9.97492C12.2379 9.48492 13.2412 9.48492 14.0929 9.97492L17.4762 11.9233C18.3162 12.4133 18.8179 13.2766 18.8179 14.2566C18.8179 15.2366 18.3162 16.1116 17.4645 16.6016Z"
                     fill="var(--color-primary)" />
                 </svg>
-
                 <span>Mediatama Mahakarya</span>
               </button>
 
@@ -268,7 +270,6 @@
                     d="M24.4887 15.9584C24.8419 15.7895 25.2481 16.07 25.2127 16.46L24.7805 21.2217C24.5355 23.555 23.5788 25.935 18.4455 25.935H9.55547C4.42213 25.935 3.46547 23.555 3.22047 21.2333L2.80976 16.7155C2.77472 16.33 3.17136 16.0497 3.52371 16.2099C4.82798 16.8028 7.43644 17.9465 9.00018 18.3474C9.16471 18.3896 9.29799 18.5072 9.36819 18.6619C10.0676 20.2029 11.6111 21.0233 13.8488 21.0233C16.0644 21.0233 17.6278 20.1713 18.3293 18.6271C18.3996 18.4723 18.5332 18.3547 18.6978 18.3123C20.3568 17.8854 23.1272 16.6095 24.4887 15.9584Z"
                     fill="var(--color-primary)" />
                 </svg>
-
                 <span>Perisai Telanta Unggul</span>
               </button>
 
@@ -282,11 +283,10 @@
                     d="M20.813 9.29836L20.6497 9.2167L19.063 8.3067L15.773 6.40503C14.7697 5.8217 13.2297 5.8217 12.2263 6.40503L8.93634 8.29503L7.34967 9.22836L7.13967 9.33336C5.09801 10.71 4.95801 10.9667 4.95801 13.1717V18.445C4.95801 20.65 5.09801 20.9067 7.18634 22.3184L12.2263 25.2234C12.728 25.5267 13.358 25.655 13.9997 25.655C14.6297 25.655 15.2713 25.515 15.773 25.2234L20.8597 22.2834C22.913 20.9067 23.0413 20.6617 23.0413 18.445V13.1717C23.0413 10.9667 22.9013 10.71 20.813 9.29836ZM17.2547 15.75L16.543 16.625C16.4263 16.7534 16.3447 16.9984 16.3563 17.1734L16.4263 18.2934C16.473 18.9817 15.983 19.3317 15.3413 19.0867L14.303 18.6667C14.1397 18.6084 13.8713 18.6084 13.708 18.6667L12.6697 19.075C12.028 19.3317 11.538 18.97 11.5847 18.2817L11.6547 17.1617C11.6663 16.9867 11.5847 16.7417 11.468 16.6134L10.7447 15.75C10.3013 15.225 10.4997 14.6417 11.1647 14.4667L12.2497 14.1867C12.4247 14.14 12.623 13.9767 12.7163 13.8367L13.323 12.9034C13.6963 12.32 14.2913 12.32 14.6763 12.9034L15.283 13.8367C15.3763 13.9884 15.5863 14.14 15.7497 14.1867L16.8347 14.4667C17.4997 14.6417 17.698 15.225 17.2547 15.75Z"
                     fill="var(--color-primary)" />
                 </svg>
-
                 <span>Perisai Anak Bangsa</span>
               </button>
 
-              <button type="button" data-tab-target="tab-4"
+              <button type="button" data-tab-target="tab-5"
                 class="tab-btn relative z-10 flex items-center gap-3 rounded-lg px-4 py-4 text-left text-sm font-medium leading-snug text-body-color transition-colors duration-300 hover:text-primary dark:text-dark-6 lg:pl-6">
                 <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path
@@ -349,19 +349,26 @@
       </div>
     </div>
   </section>
-  <!-- ====== Sidebar Tabs Section End ====== -->
 
   <script>
     const sidebarMenu = document.getElementById("sidebar-menu");
-    const menuIndicator = document.getElementById("menu-indicator");
+    const menuIndicatorBg = document.getElementById("menu-indicator-bg");
+    const menuIndicatorBar = document.getElementById("menu-indicator-bar");
     const menuButtons = sidebarMenu.querySelectorAll(".tab-btn");
     const Panels = document.querySelectorAll(".tab-panel");
 
     function moveIndicatorTo(button) {
       const menuRect = sidebarMenu.getBoundingClientRect();
       const btnRect = button.getBoundingClientRect();
-      menuIndicator.style.top = (btnRect.top - menuRect.top) + "px";
-      menuIndicator.style.height = btnRect.height + "px";
+      const top = btnRect.top - menuRect.top;
+      const height = btnRect.height;
+
+      menuIndicatorBg.style.top = top + "px";
+      menuIndicatorBg.style.height = height + "px";
+
+      const barInset = 6;
+      menuIndicatorBar.style.top = (top + barInset) + "px";
+      menuIndicatorBar.style.height = (height - barInset * 2) + "px";
     }
 
     function setIndicatorToActive() {
