@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="pageTitle">Coming Soon | Perisai Group</title>
+  <link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon" />
+  <link rel="stylesheet" href="assets/css/animate.css" />
+  <link rel="stylesheet" href="./src/css/tailwind.css" />
+  <script src="assets/js/wow.min.js"></script>
+  <script>
+    new WOW().init();
+  </script>
+</head>
+
+<body>
+
+  <!-- ====== Coming Soon Section Start ====== -->
+  <section class="flex min-h-screen items-center bg-white py-20 dark:bg-dark-2">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-wrap items-center justify-center -mx-4">
+        <div class="w-full px-4 text-center">
+
+          <!-- Logo unit bisnis (dinamis) -->
+          <div id="unitLogoWrap" class="mx-auto mb-8 flex h-24 w-24 items-center justify-center">
+            <img id="unitLogo" src="assets/images/logo/logo-rpi.svg" alt="Logo" class="h-24 w-24" />
+          </div>
+
+          <span class="mb-3 inline-block rounded-full bg-primary/10 px-5 py-2 text-sm font-semibold uppercase tracking-wide text-primary">
+            Coming Soon
+          </span>
+
+          <h1 id="unitName" class="mx-auto mb-5 max-w-[600px] text-2xl font-bold text-dark dark:text-white sm:text-2xl md:text-[24px] md:leading-[1.2]">
+            Nama Unit Bisnis
+          </h1>
+
+          <p id="unitDesc" class="mx-auto mb-10 max-w-[500px] text-base leading-relaxed text-body-color dark:text-dark-6">
+            Halaman ini sedang dalam pengembangan. Kami sedang menyiapkan sesuatu yang menarik untuk unit bisnis ini.
+          </p>
+
+          <a href="business-unit.html"
+            class="inline-flex items-center gap-2 rounded-md bg-primary px-7 py-3 text-base font-medium text-white transition hover:bg-blue-dark">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11 3L5 9L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            Kembali ke Business Unit
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ====== Coming Soon Section End ====== -->
+
+  <script>
+    const unitData = {
+      ptb: {
+        name: "PT Perisai Tekhnologi Bangsa",
+        desc: "Perusahaan yang bergerak di bidang Teknologi, Penyedia Portal Web dan/atau Platform Digital serta Aktivitas Pemrograman Komputer. Halaman detail unit bisnis ini sedang kami siapkan.",
+        logo: "assets/images/logo/logo-ptb.svg",
+      },
+      ptu: {
+        name: "PT Perisai Talenta Unggul",
+        desc: "Perusahaan yang bergerak di bidang outsourcing skala kecil, menyediakan tenaga kerja untuk mitra strategis. Halaman detail unit bisnis ini sedang kami siapkan.",
+        logo: "assets/images/logo/logo-ptu.svg",
+      },
+      pab: {
+        name: "PT Perisai Anak Bangsa",
+        desc: "Perusahaan yang bergerak di bidang outsourcing skala besar serta perdagangan buah yang mengandung minyak. Halaman detail unit bisnis ini sedang kami siapkan.",
+        logo: "assets/images/logo/logo-pab.svg",
+      },
+      pmm: {
+        name: "PT Perisai Mediatama Mahakarya",
+        desc: "Perusahaan yang bergerak di bidang event dan perfilman, penyedia extras/talent. Halaman detail unit bisnis ini sedang kami siapkan.",
+        logo: "assets/images/logo/logo-pmm.svg",
+      },
+      dpi: {
+        name: "PT Dapoer Perisai Indonesia",
+        desc: "Perusahaan yang bergerak di bidang Food and Beverage (F&B), menaungi M&K Bahari dan M&K Coffee. Halaman detail unit bisnis ini sedang kami siapkan.",
+        logo: "assets/images/logo/logo-dpi.svg",
+      },
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const unitKey = params.get("unit");
+    const unit = unitData[unitKey];
+
+    if (unit) {
+      document.getElementById("unitName").textContent = unit.name;
+      document.getElementById("unitDesc").textContent = unit.desc;
+      document.getElementById("unitLogo").src = unit.logo;
+      document.getElementById("unitLogo").alt = "Logo " + unit.name;
+      document.getElementById("pageTitle").textContent = unit.name + " | Perisai Group";
+    }
+  </script>
+
+  <!-- ====== All Scripts -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
