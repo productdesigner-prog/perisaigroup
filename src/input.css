@@ -26,8 +26,8 @@ layer(base);
   --color-dark-6: #9ca3af;
   --color-dark-7: #d1d5db;
   --color-dark-8: #e5e7eb;
-  --color-primary: #0052FF;
-  --color-onsurface: #3374FF;
+  --color-primary: #0052ff;
+  --color-onsurface: #3374ff;
   --color-blue-dark: #1b44c8;
   --color-secondary: #13c296;
   --color-body-color: #637381;
@@ -48,7 +48,7 @@ layer(base);
   --shadow-1: 0px 1px 3px 0px rgba(166, 175, 195, 0.4);
   --shadow-2: 0px 5px 12px 0px rgba(0, 0, 0, 0.1);
 
-   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {
@@ -231,7 +231,7 @@ layer(base);
 }
 
 /* Panah lancip nempel langsung di card (pseudo-element) */
-.journey-card::after {
+/* .journey-card::after {
   content: "";
   position: absolute;
   left: 50%;
@@ -242,7 +242,7 @@ layer(base);
   border-left: 9px solid transparent;
   border-right: 9px solid transparent;
   border-top: 9px solid currentColor;
-}
+} */
 
 .journey-tail-primary::after {
   color: var(--color-primary);
@@ -362,80 +362,475 @@ layer(base);
   transform: translateY(-50%);
 }
 
-/* Pin peta */
-.map-pin {
+.coverage-section {
+  position: relative;
+  width: 100%;
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+/* =========================
+       MAP
+    ========================= */
+
+.attendance-map {
+  position: relative;
+  width: 100%;
+  max-width: 1140px;
+}
+
+/*
+     * Container pin
+     */
+.attendance-pin {
   position: absolute;
-  transform: translate(-50%, -100%);
-  width: 24px;
-  height: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 999px;
+
+  background: #2563eb;
+
+  transform: translate(-50%, -50%) scale(0);
+
+  opacity: 0;
+
   cursor: pointer;
+
+  pointer-events: auto;
+
+  box-shadow:
+    0 0 0 5px rgba(37, 99, 235, 0.12),
+    0 3px 10px rgba(37, 99, 235, 0.25);
+
+  animation: attendancePinAppear 650ms cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease;
 }
 
-.map-pin::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 24px;
-  height: 24px;
-  background-color: var(--color-primary);
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C7.6 0 4 3.6 4 8c0 5.4 7 15.4 7.3 15.8.2.3.5.4.7.4s.5-.1.7-.4C13 23.4 20 13.4 20 8c0-4.4-3.6-8-8-8zm0 12c-2.2 0-4-1.8-4-4s1.8-4 4-4 4 1.8 4 4-1.8 4-4 4z'/%3E%3C/svg%3E");
-  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C7.6 0 4 3.6 4 8c0 5.4 7 15.4 7.3 15.8.2.3.5.4.7.4s.5-.1.7-.4C13 23.4 20 13.4 20 8c0-4.4-3.6-8-8-8zm0 12c-2.2 0-4-1.8-4-4s1.8-4 4-4 4 1.8 4 4-1.8 4-4 4z'/%3E%3C/svg%3E");
-  -webkit-mask-size: contain;
-  mask-size: contain;
-  -webkit-mask-repeat: no-repeat;
-  mask-repeat: no-repeat;
-  z-index: 2;
+/*
+     * Small
+     */
+.attendance-pin.pin-small {
+  width: 10px;
+  height: 10px;
 }
 
-.map-pin::after {
-  content: "";
-  position: absolute;
-  bottom: -2px;
-  left: 50%;
-  transform: translateX(-50%);
+/*
+     * Medium
+     */
+.attendance-pin.pin-medium {
   width: 14px;
   height: 14px;
-  border-radius: 50%;
+}
+
+/*
+     * Large
+     */
+.attendance-pin.pin-large {
+  width: 18px;
+  height: 18px;
+}
+
+/*
+     * Pulse effect
+     */
+.attendance-pin::before {
+  content: "";
+
+  position: absolute;
+  inset: -5px;
+
+  border-radius: inherit;
+
+  background: rgba(37, 99, 235, 0.12);
+
+  opacity: 0;
+
+  transform: scale(0.7);
+}
+
+/*
+     * Hover
+     */
+.attendance-pin:hover {
+  z-index: 20;
+
+  transform: translate(-50%, -50%) scale(1.5);
+
+  box-shadow:
+    0 0 0 8px rgba(37, 99, 235, 0.14),
+    0 5px 15px rgba(37, 99, 235, 0.3);
+}
+
+/*
+     * Tooltip
+     */
+.attendance-tooltip {
+  position: absolute;
+
+  left: 50%;
+  bottom: 18px;
+
+  min-width: max-content;
+
+  padding: 8px 10px;
+
+  border-radius: 8px;
+
+  background: #111827;
+  color: white;
+
+  font-size: 11px;
+  line-height: 1.4;
+
+  white-space: nowrap;
+
+  opacity: 0;
+
+  pointer-events: none;
+
+  transform: translate(-50%, 5px);
+
+  transition:
+    opacity 180ms ease,
+    transform 180ms ease;
+
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/*
+     * Tooltip arrow
+     */
+.attendance-tooltip::after {
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+  bottom: -4px;
+
+  width: 8px;
+  height: 8px;
+
+  background: #111827;
+
+  transform: translateX(-50%) rotate(45deg);
+}
+
+/*
+     * Show tooltip
+     */
+.attendance-pin:hover .attendance-tooltip {
+  opacity: 1;
+
+  transform: translate(-50%, 0);
+}
+
+/*
+     * Tooltip title
+     */
+.attendance-tooltip strong {
+  display: block;
+
+  margin-bottom: 2px;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/*
+     * Tooltip number
+     */
+.attendance-tooltip span {
+  display: block;
+
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.perisai-letter {
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1;
+  color: white;
+  flex-shrink: 0;
+  width: 32px;
+  text-align: center;
+}
+
+.perisai-dot {
+  display: none;
+}
+
+.perisai-line {
+  width: 32px;
+  height: 2px;
+  background-color: rgba(255, 255, 255, 0.4);
+  display: block;
+  flex-shrink: 0;
+  transition: background-color 0.3s ease;
+}
+
+.group:hover .perisai-line {
   background-color: var(--color-primary);
-  opacity: 0.25;
-  animation: pin-pulse 1.8s ease-out infinite;
-  z-index: 1;
 }
 
-@keyframes pin-pulse {
+/* Mobile: icon di atas, title & subtitle di bawahnya (column, center) */
+.perisai-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: auto;
+  padding: 16px 12px;
+  gap: 0;
+  cursor: pointer;
+  text-align: center;
+}
+
+.perisai-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.15);
+  margin-bottom: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.perisai-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.group:hover .perisai-icon {
+  background-color: var(--color-primary);
+}
+
+.perisai-title {
+  width: 100%;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 2px;
+  white-space: nowrap;
+}
+
+.perisai-subtitle {
+  width: 100%;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.perisai-scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.perisai-scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ===== Desktop (lg ke atas): kembali ke layout kolom vertikal asli ===== */
+@media (min-width: 960px) {
+  .perisai-letter {
+    font-size: 80px;
+    width: auto;
+  }
+
+  .perisai-dot {
+    display: block;
+    margin-top: 10px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: white;
+    transition: background-color 0.3s ease;
+  }
+
+  .group:hover .perisai-dot {
+    background-color: var(--color-primary);
+  }
+
+  .perisai-line {
+    width: 2px;
+    height: 30px;
+  }
+
+  .perisai-card {
+    flex-direction: column;
+    width: 150px;
+    min-height: 190px;
+    padding: 24px 16px 20px;
+    gap: 0;
+    text-align: center;
+  }
+
+  .perisai-icon {
+    margin-bottom: 14px;
+  }
+
+  .perisai-title,
+  .perisai-subtitle {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* =========================
+       PIN ANIMATION
+    ========================= */
+
+@keyframes attendancePinAppear {
   0% {
-    transform: translateX(-50%) scale(0.6);
-    opacity: 0.5;
-  }
-
-  100% {
-    transform: translateX(-50%) scale(2.4);
     opacity: 0;
+    transform: translate(-50%, -50%) scale(0);
   }
-}
 
-.map-pin:hover::before {
-  animation: pin-bounce 0.4s ease;
-}
+  60% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.25);
+  }
 
-@keyframes pin-bounce {
-  0%,
   100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(-6px);
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
   }
 }
 
-/* Tooltip nama kota saat hover */
-.map-pin[data-city]:hover::before {
-  filter: brightness(1.1);
+/* =========================
+       PIN (dibuat oleh JS)
+    ========================= */
+.attendance-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border-radius: 999px;
+  background: #2563eb;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.2);
+  cursor: pointer;
+  pointer-events: auto;
+  z-index: 10;
+  animation: attendancePinAppear 0.4s ease forwards;
 }
 
-#subjectTarget option {
-    padding: 24px 16px;
-    border-radius: 8px;
+.pin-small {
+  width: 7px;
+  height: 7px;
+}
+
+.pin-medium {
+  width: 9px;
+  height: 9px;
+}
+
+.pin-large {
+  width: 12px;
+  height: 12px;
+}
+
+/* Pin HQ: beda warna & selalu tampil di atas pin lain */
+.attendance-pin.pin-hq {
+  width: 18px;
+  height: 18px;
+  background: #58ff49;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 5px rgba(37, 158, 6, 0.25);
+  z-index: 999;
+}
+
+.attendance-tooltip {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 6px;
+  padding: 4px 10px;
+  background: #111827;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 6px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+  z-index: 50;
+}
+
+.attendance-pin:hover .attendance-tooltip {
+  opacity: 1;
+}
+
+/* =========================
+       LEGEND
+    ========================= */
+.coverage-dot {
+  display: block;
+  border-radius: 999px;
+  background: #2563eb;
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.coverage-dot-sm {
+  width: 7px;
+  height: 7px;
+}
+
+.coverage-dot-md {
+  width: 9px;
+  height: 9px;
+}
+
+.coverage-dot-lg {
+  width: 12px;
+  height: 12px;
+}
+
+.coverage-dot.pin-hq {
+  background: #f6de01;
+  box-shadow: 0 0 0 2px rgba(138, 138, 6, 0.25);
+}
+
+/* =========================
+       MOBILE
+    ========================= */
+
+@media (max-width: 768px) {
+  .coverage-section {
+    padding: 50px 0;
   }
+
+  .attendance-map {
+    width: 100%;
+  }
+
+  .attendance-tooltip {
+    font-size: 10px;
+  }
+}
+
+/* =========================
+       REDUCE MOTION
+    ========================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .attendance-pin {
+    animation: none;
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}

@@ -105,12 +105,12 @@
                     <span class="nav-text">Investor</span>
                   </a>
                 </li>
-                <!-- <li class="relative group">
+                <li class="relative group">
                   <a href="career.html"
                     class="flex py-2 mx-8 text-base font-medium ud-menu-scroll text-dark group-hover:text-primary dark:text-white lg:ml-7 lg:mr-0 lg:inline-flex lg:px-0 lg:py-6 lg:text-white lg:group-hover:text-white lg:group-hover:opacity-70 xl:ml-10">
                     <span class="nav-text">Career</span>
                   </a>
-                </li> -->
+                </li>
                 <li class="relative group">
                   <a href="contact.html"
                     class="flex py-2 mx-8 text-base font-medium ud-menu-scroll text-dark group-hover:text-primary dark:text-white lg:ml-7 lg:mr-0 lg:inline-flex lg:px-0 lg:py-6 lg:text-white lg:group-hover:text-white lg:group-hover:opacity-70 xl:ml-10">
@@ -171,7 +171,7 @@
   <!-- ====== Navbar Section End -->
 
   <!-- ====== Hero Section Start -->
-  <div id="home" class="relative overflow-hidden bg-primary min-h-screen flex items-center">
+  <div id="home" class="relative overflow-hidden min-h-screen flex items-center">
 
     <!-- Gambar siang (light mode) -->
     <img src="assets/images/hero/hero-image-day.jpg" alt="Hero banner"
@@ -228,7 +228,7 @@
         <!-- Card 1 -->
         <div class="w-full px-4 mb-8 sm:w-1/2 lg:w-1/4 lg:mb-0">
           <div
-            class="wow fadeInUp group h-full rounded-2xl border border-stroke bg-white p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-pricing dark:border-dark-3 dark:bg-dark-2"
+            class="wow fadeInUp group h-full rounded-3xl border border-stroke bg-white p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-pricing dark:border-dark-3 dark:bg-dark-2"
             data-wow-delay=".15s">
             <div
               class="mx-auto mb-6 flex h-[70px] w-[70px] items-center justify-center rounded-full bg-primary/10 transition-all duration-300 group-hover:scale-110 group-hover:bg-primary/20">
@@ -250,7 +250,7 @@
         <!-- Card 2 -->
         <div class="w-full px-4 mb-8 sm:w-1/2 lg:w-1/4 lg:mb-0">
           <div
-            class="wow fadeInUp group h-full rounded-2xl border border-stroke bg-white p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-pricing dark:border-dark-3 dark:bg-dark-2"
+            class="wow fadeInUp group h-full rounded-3xl border border-stroke bg-white p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-pricing dark:border-dark-3 dark:bg-dark-2"
             data-wow-delay=".15s">
             <div
               class="mx-auto mb-6 flex h-[70px] w-[70px] items-center justify-center rounded-full bg-primary/10 transition-all duration-300 group-hover:scale-110 group-hover:bg-primary/20">
@@ -272,7 +272,7 @@
         <!-- Card 3 -->
         <div class="w-full px-4 mb-8 sm:w-1/2 lg:w-1/4 lg:mb-0">
           <div
-            class="wow fadeInUp group h-full rounded-2xl border border-stroke bg-white p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-pricing dark:border-dark-3 dark:bg-dark-2"
+            class="wow fadeInUp group h-full rounded-3xl border border-stroke bg-white p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-pricing dark:border-dark-3 dark:bg-dark-2"
             data-wow-delay=".15s">
             <div
               class="mx-auto mb-6 flex h-[70px] w-[70px] items-center justify-center rounded-full bg-primary/10 transition-all duration-300 group-hover:scale-110 group-hover:bg-primary/20">
@@ -294,7 +294,7 @@
         <!-- Card 4 -->
         <div class="w-full px-4 sm:w-1/2 lg:w-1/4">
           <div
-            class="wow fadeInUp group h-full rounded-2xl border border-stroke bg-white p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-pricing dark:border-dark-3 dark:bg-dark-2"
+            class="wow fadeInUp group h-full rounded-3xl border border-stroke bg-white p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-pricing dark:border-dark-3 dark:bg-dark-2"
             data-wow-delay=".15s">
             <div
               class="mx-auto mb-6 flex h-[70px] w-[70px] items-center justify-center rounded-full bg-primary/10 transition-all duration-300 group-hover:scale-110 group-hover:bg-primary/20">
@@ -321,7 +321,7 @@
   <section id="about" class="relative overflow-hidden bg-dark py-20 lg:py-[100px]">
 
     <div class="absolute inset-0 z-0">
-      <img src="./assets/images/about/about-image-03.jpeg" alt="about background"
+      <img src="./assets/images/about/about-image-01.jpeg" alt="about background"
         class="h-full w-full object-cover object-center" />
       <!-- Overlay gelap supaya teks tetap terbaca -->
       <div class="absolute inset-0 bg-dark/90"></div>
@@ -487,150 +487,6 @@
   </section>
   <!-- ====== Brand Values / PERISAI Section End ====== -->
 
-  <style>
-    .perisai-letter {
-      font-size: 32px;
-      font-weight: 800;
-      line-height: 1;
-      color: white;
-      flex-shrink: 0;
-      width: 32px;
-      text-align: center;
-    }
-
-    .perisai-dot {
-      display: none;
-    }
-
-    .perisai-line {
-      width: 32px;
-      height: 2px;
-      background-color: rgba(255, 255, 255, 0.4);
-      display: block;
-      flex-shrink: 0;
-      transition: background-color 0.3s ease;
-    }
-
-    .group:hover .perisai-line {
-      background-color: var(--color-primary);
-    }
-
-    /* Mobile: icon di atas, title & subtitle di bawahnya (column, center) */
-    .perisai-card {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      min-height: auto;
-      padding: 16px 12px;
-      gap: 0;
-      cursor: pointer;
-      text-align: center;
-    }
-
-    .perisai-icon {
-      display: flex;
-      flex-shrink: 0;
-      align-items: center;
-      justify-content: center;
-      width: 40px;
-      height: 40px;
-      border-radius: 999px;
-      background-color: rgba(255, 255, 255, 0.15);
-      margin-bottom: 10px;
-      transition: background-color 0.3s ease;
-    }
-
-    .perisai-icon svg {
-      width: 20px;
-      height: 20px;
-    }
-
-    .group:hover .perisai-icon {
-      background-color: var(--color-primary);
-    }
-
-    .perisai-title {
-      width: 100%;
-      text-align: center;
-      font-size: 14px;
-      font-weight: 700;
-      color: white;
-      margin-bottom: 2px;
-      white-space: nowrap;
-    }
-
-    .perisai-subtitle {
-      width: 100%;
-      text-align: center;
-      font-size: 12px;
-      line-height: 1.4;
-      color: rgba(255, 255, 255, 0.7);
-    }
-
-    .perisai-scrollbar-hide::-webkit-scrollbar {
-      display: none;
-    }
-
-    .perisai-scrollbar-hide {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
-    }
-
-    /* ===== Desktop (lg ke atas): kembali ke layout kolom vertikal asli ===== */
-    @media (min-width: 960px) {
-      .perisai-letter {
-        font-size: 80px;
-        width: auto;
-      }
-
-      .perisai-dot {
-        display: block;
-        margin-top: 10px;
-        width: 8px;
-        height: 8px;
-        border-radius: 50%;
-        background-color: white;
-        transition: background-color 0.3s ease;
-      }
-
-      .group:hover .perisai-dot {
-        background-color: var(--color-primary);
-      }
-
-      .perisai-line {
-        width: 2px;
-        height: 30px;
-      }
-
-      .perisai-card {
-        flex-direction: column;
-        width: 150px;
-        min-height: 190px;
-        padding: 24px 16px 20px;
-        gap: 0;
-        text-align: center;
-      }
-
-      .perisai-icon {
-        margin-bottom: 14px;
-      }
-
-      .perisai-title,
-      .perisai-subtitle {
-        width: 100%;
-        text-align: center;
-      }
-    }
-  </style>
-
-
-
-
-
-
-
   <!-- ====== Journey / Timeline Section Start ====== -->
   <section id="journey" class="relative overflow-hidden bg-white py-20 dark:bg-dark lg:py-[80px]">
     <div class="container px-4 mx-auto">
@@ -656,18 +512,26 @@
         <!-- Item 1 -->
         <div class="journey-item group relative z-10 flex w-[280px] flex-shrink-0 flex-col items-center">
           <div
-            class="journey-card journey-tail-primary relative w-full cursor-pointer rounded-xl bg-primary p-6 opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl">
+            class="journey-card journey-tail-primary relative flex w-full cursor-pointer flex-col items-center rounded-3xl border-1 border-stroke bg-white p-6 text-center opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl dark:border-dark-3 dark:bg-dark-2">
 
-            <p class="text-lg font-bold leading-snug text-white">
-              PT Binajasa Abadikarya
+            <a href="#">
+              <img src="./assets/images/logo/logo-bijak.svg" alt="bijak" class="h-16 w-auto dark:hidden" />
+              <img src="./assets/images/logo/logo-bijak-white.svg" alt="bijak" class="hidden h-16 w-auto dark:block" />
+            </a>
+
+            <p class="text-lg font-bold leading-snug text-dark dark:text-white text-dark">
+              BIJAK
             </p>
-            <p class="mb-4 text-sm leading-relaxed text-white/90">
+
+            <p class="mb-4 text-sm leading-relaxed text-body-color">
               Strategic Partner
             </p>
-            <p class="mb-4 text-sm leading-relaxed text-white/90">
+
+            <p class="mb-4 text-sm leading-relaxed text-body-color">
               April 2018
             </p>
           </div>
+
           <span class="journey-line bg-primary transition-all duration-500 group-hover:h-[36px]"></span>
           <span class="journey-pin" data-pin-color="primary"></span>
           <span class="journey-year">2018</span>
@@ -676,18 +540,27 @@
         <!-- Item 2 -->
         <div class="journey-item group relative z-10 flex w-[280px] flex-shrink-0 flex-col items-center">
           <div
-            class="journey-card journey-tail-primary relative w-full cursor-pointer rounded-xl bg-primary p-6 opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl">
+            class="journey-card journey-tail-primary relative flex w-full cursor-pointer flex-col items-center rounded-3xl border-1 border-stroke bg-white p-6 text-center opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl dark:border-dark-3 dark:bg-dark-2">
 
-            <p class="text-lg font-bold leading-snug text-white">
-              PT Personel Alih Daya Tbk
+            <a href="#">
+              <img src="./assets/images/logo/logo-persada.svg" alt="persada" class="h-16 w-auto dark:hidden" />
+              <img src="./assets/images/logo/logo-persada-white.svg" alt="persada"
+                class="hidden h-16 w-auto dark:block" />
+            </a>
+
+            <p class="text-lg font-bold leading-snug text-dark dark:text-white text-dark">
+              PERSADA
             </p>
-            <p class="mb-4 text-sm leading-relaxed text-white/90">
+
+            <p class="mb-4 text-sm leading-relaxed text-body-color">
               Strategic Partner
             </p>
-            <p class="mb-4 text-sm leading-relaxed text-white/90">
+
+            <p class="mb-4 text-sm leading-relaxed text-body-color">
               Juni 2022
             </p>
           </div>
+
           <span class="journey-line bg-primary transition-all duration-500 group-hover:h-[36px]"></span>
           <span class="journey-pin" data-pin-color="primary"></span>
           <span class="journey-year">2022</span>
@@ -696,100 +569,165 @@
         <!-- Item 3 -->
         <div class="journey-item group relative z-10 flex w-[280px] flex-shrink-0 flex-col items-center">
           <div
-            class="journey-card journey-tail-secondary relative w-full cursor-pointer rounded-xl bg-secondary p-6 opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl">
+            class="journey-card journey-tail-primary relative flex w-full cursor-pointer flex-col items-center rounded-3xl border-1 border-stroke bg-white p-6 text-center opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl dark:border-dark-3 dark:bg-dark-2">
 
-            <p class="text-lg font-bold leading-snug text-white">
-              PT Mediatama Mahakarya
-            </p>
-            <p class="mb-4 text-sm leading-relaxed text-white/90">
-              22 Januari 2025
-            </p>
-          </div>
-          <span class="journey-line bg-secondary transition-all duration-500 group-hover:h-[36px]"></span>
-          <span class="journey-pin" data-pin-color="secondary"></span>
-          <span class="journey-year">2025</span>
-        </div>
+            <a href="#">
+              <img src="./assets/images/logo/logo-hadir.svg" alt="ptb" class="h-16 w-auto dark:hidden" />
+              <img src="./assets/images/logo/logo-hadir-white.svg" alt="ptb" class="hidden h-16 w-auto dark:block" />
+            </a>
 
-        <!-- Item 4 -->
-        <div class="journey-item group relative z-10 flex w-[280px] flex-shrink-0 flex-col items-center">
-          <div
-            class="journey-card journey-tail-primary relative w-full cursor-pointer rounded-xl bg-primary p-6 opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl">
-
-            <p class="text-lg font-bold leading-snug text-white">
-              PT Perisai Teknologi Bangsa
-            </p>
-            <p class="mb-4 text-sm leading-relaxed text-white/90">
-              21 April 2025
-            </p>
-          </div>
-          <span class="journey-line bg-primary transition-all duration-500 group-hover:h-[36px]"></span>
-          <span class="journey-pin" data-pin-color="primary"></span>
-          <span class="journey-year">2025</span>
-        </div>
-
-        <!-- Item 5 -->
-        <div class="journey-item group relative z-10 flex w-[280px] flex-shrink-0 flex-col items-center">
-          <div
-            class="journey-card journey-tail-primary relative w-full cursor-pointer rounded-xl bg-primary p-6 opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl">
-
-            <p class="text-lg font-bold leading-snug text-white">
+            <p class="text-lg font-bold leading-snug text-dark dark:text-white text-dark">
               Perisaiku Hadir
             </p>
-            <p class="mb-4 text-sm leading-relaxed text-white/90">
+            <p class="mb-4 text-sm leading-relaxed text-body-color">
               Agustus 2024
             </p>
           </div>
+
           <span class="journey-line bg-primary transition-all duration-500 group-hover:h-[36px]"></span>
           <span class="journey-pin" data-pin-color="primary"></span>
           <span class="journey-year">2024</span>
         </div>
 
+        <!-- Item 4 -->
+        <div class="journey-item group relative z-10 flex w-[280px] flex-shrink-0 flex-col items-center">
+          <div
+            class="journey-card journey-tail-primary relative flex w-full cursor-pointer flex-col items-center rounded-3xl border-1 border-stroke bg-white p-6 text-center opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl dark:border-dark-3 dark:bg-dark-2">
+
+            <a href="#">
+              <img src="./assets/images/logo/logo-mediatama.svg" alt="mediatama" class="h-16 w-auto dark:hidden" />
+              <img src="./assets/images/logo/logo-mediatama-white.svg" alt="mediatama"
+                class="hidden h-16 w-auto dark:block" />
+            </a>
+
+            <p class="text-lg font-bold leading-snug text-dark dark:text-white text-dark">
+              Mediatama Mahakarya
+            </p>
+            <p class="mb-4 text-sm leading-relaxed text-body-color">
+              Januari 2025
+            </p>
+          </div>
+
+          <span class="journey-line bg-primary transition-all duration-500 group-hover:h-[36px]"></span>
+          <span class="journey-pin" data-pin-color="primary"></span>
+          <span class="journey-year">2025</span>
+        </div>
+
+
+        <!-- Item 5 -->
+
+        <div class="journey-item group relative z-10 flex w-[280px] flex-shrink-0 flex-col items-center">
+          <div
+            class="journey-card journey-tail-primary relative flex w-full cursor-pointer flex-col items-center rounded-3xl border-1 border-stroke bg-white p-6 text-center opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl dark:border-dark-3 dark:bg-dark-2">
+
+            <a href="#">
+              <img src="./assets/images/logo/logo-ptb.svg" alt="ptb" class="h-16 w-auto dark:hidden" />
+              <img src="./assets/images/logo/logo-ptb-white.svg" alt="ptb" class="hidden h-16 w-auto dark:block" />
+            </a>
+
+            <p class="text-lg font-bold leading-snug text-dark dark:text-white text-dark">
+              Perisai Teknologi Bangsa
+            </p>
+            <p class="mb-4 text-sm leading-relaxed text-body-color">
+              April 2025
+            </p>
+          </div>
+
+          <span class="journey-line bg-primary transition-all duration-500 group-hover:h-[36px]"></span>
+          <span class="journey-pin" data-pin-color="primary"></span>
+          <span class="journey-year">2025</span>
+        </div>
+
+
+
         <!-- Item 6 -->
         <div class="journey-item group relative z-10 flex w-[280px] flex-shrink-0 flex-col items-center">
           <div
-            class="journey-card journey-tail-warning relative w-full cursor-pointer rounded-xl bg-warning p-6 opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl">
+            class="journey-card journey-tail-primary relative flex w-full cursor-pointer flex-col items-center rounded-3xl border-1 border-stroke bg-white p-6 text-center opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl dark:border-dark-3 dark:bg-dark-2">
 
-            <p class="text-lg font-bold leading-snug text-white">
-              PT Rumah Perisai Indonesia
+            <a href="#">
+              <img src="./assets/images/logo/logo-rpi.svg" alt="rpi" class="h-16 w-auto dark:hidden" />
+              <img src="./assets/images/logo/logo-rpi-white.svg" alt="rpi" class="hidden h-16 w-auto dark:block" />
+            </a>
+
+            <p class="text-lg font-bold leading-snug text-dark dark:text-white text-dark">
+              Rumah Perisai Indonesia
             </p>
-            <p class="mb-4 text-sm leading-relaxed text-white/90">
-              02 Juli 2025
+            <p class="mb-4 text-sm leading-relaxed text-body-color">
+              Juli 2025
             </p>
           </div>
-          <span class="journey-line bg-warning transition-all duration-500 group-hover:h-[36px]"></span>
-          <span class="journey-pin" data-pin-color="warning"></span>
+
+          <span class="journey-line bg-primary transition-all duration-500 group-hover:h-[36px]"></span>
+          <span class="journey-pin" data-pin-color="primary"></span>
           <span class="journey-year">2025</span>
         </div>
 
         <!-- Item 7 -->
         <div class="journey-item group relative z-10 flex w-[280px] flex-shrink-0 flex-col items-center">
           <div
-            class="journey-card journey-tail-secondary relative w-full cursor-pointer rounded-xl bg-secondary p-6 opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl">
+            class="journey-card journey-tail-primary relative flex w-full cursor-pointer flex-col items-center rounded-3xl border-1 border-stroke bg-white p-6 text-center opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl dark:border-dark-3 dark:bg-dark-2">
 
-            <p class="text-lg font-bold leading-snug text-white">
-              PT Perisai Talenta Unggul
+            <a href="#">
+              <img src="./assets/images/logo/logo-ptu.svg" alt="ptu" class="h-16 w-auto dark:hidden" />
+              <img src="./assets/images/logo/logo-ptu-white.svg" alt="ptu" class="hidden h-16 w-auto dark:block" />
+            </a>
+
+            <p class="text-lg font-bold leading-snug text-dark dark:text-white text-dark">
+              Perisai Talenta Unggul
             </p>
-            <p class="mb-4 text-sm leading-relaxed text-white/90">
-              08 Juli 2025
+            <p class="mb-4 text-sm leading-relaxed text-body-color">
+              Juli 2025
             </p>
           </div>
-          <span class="journey-line bg-secondary transition-all duration-500 group-hover:h-[36px]"></span>
-          <span class="journey-pin" data-pin-color="secondary"></span>
+
+          <span class="journey-line bg-primary transition-all duration-500 group-hover:h-[36px]"></span>
+          <span class="journey-pin" data-pin-color="primary"></span>
           <span class="journey-year">2025</span>
         </div>
 
         <!-- Item 8 -->
         <div class="journey-item group relative z-10 flex w-[280px] flex-shrink-0 flex-col items-center">
           <div
-            class="journey-card journey-tail-primary relative w-full cursor-pointer rounded-xl bg-primary p-6 opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl">
+            class="journey-card journey-tail-primary relative flex w-full cursor-pointer flex-col items-center rounded-3xl border-1 border-stroke bg-white p-6 text-center opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl dark:border-dark-3 dark:bg-dark-2">
 
-            <p class="text-lg font-bold leading-snug text-white">
+            <a href="#">
+              <img src="./assets/images/logo/logo-talenta.svg" alt="talenta" class="h-16 w-auto dark:hidden" />
+              <img src="./assets/images/logo/logo-talenta-white.svg" alt="talenta"
+                class="hidden h-16 w-auto dark:block" />
+            </a>
+
+            <p class="text-lg font-bold leading-snug text-dark dark:text-white text-dark">
               Perisaiku Talenta
             </p>
-            <p class="mb-4 text-sm leading-relaxed text-white/90">
+            <p class="mb-4 text-sm leading-relaxed text-body-color">
               Agustus 2025
             </p>
           </div>
+
+          <span class="journey-line bg-primary transition-all duration-500 group-hover:h-[36px]"></span>
+          <span class="journey-pin" data-pin-color="primary"></span>
+          <span class="journey-year">2025</span>
+        </div>
+
+        <!-- Item 8 -->
+        <div class="journey-item group relative z-10 flex w-[280px] flex-shrink-0 flex-col items-center">
+          <div
+            class="journey-card journey-tail-primary relative flex w-full cursor-pointer flex-col items-center rounded-3xl border-1 border-stroke bg-white p-6 text-center opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl dark:border-dark-3 dark:bg-dark-2">
+
+            <a href="#">
+              <img src="./assets/images/logo/logo-pab.svg" alt="pab" class="h-16 w-auto dark:hidden" />
+              <img src="./assets/images/logo/logo-pab-white.svg" alt="pab" class="hidden h-16 w-auto dark:block" />
+            </a>
+
+            <p class="text-lg font-bold leading-snug text-dark dark:text-white text-dark">
+              Perisai Anak Bangsa
+            </p>
+            <p class="mb-4 text-sm leading-relaxed text-body-color">
+              Juli 2025
+            </p>
+          </div>
+
           <span class="journey-line bg-primary transition-all duration-500 group-hover:h-[36px]"></span>
           <span class="journey-pin" data-pin-color="primary"></span>
           <span class="journey-year">2025</span>
@@ -798,51 +736,23 @@
         <!-- Item 9 -->
         <div class="journey-item group relative z-10 flex w-[280px] flex-shrink-0 flex-col items-center">
           <div
-            class="journey-card journey-tail-secondary relative w-full cursor-pointer rounded-xl bg-secondary p-6 opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl">
+            class="journey-card journey-tail-primary relative flex w-full cursor-pointer flex-col items-center rounded-3xl border-1 border-stroke bg-white p-6 text-center opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl dark:border-dark-3 dark:bg-dark-2">
 
-            <p class="text-lg font-bold leading-snug text-white">
-              PT Perisai Talenta Unggul
+            <a href="#">
+              <img src="./assets/images/logo/logo-dpi.svg" alt="dpi" class="h-16 w-auto dark:hidden" />
+              <img src="./assets/images/logo/logo-dpi-white.svg" alt="dpi" class="hidden h-16 w-auto dark:block" />
+            </a>
+
+            <p class="text-lg font-bold leading-snug text-dark dark:text-white text-dark">
+              Dapoer Perisai Indonesia
             </p>
-            <p class="mb-4 text-sm leading-relaxed text-white/90">
-              08 Juli 2025
+            <p class="mb-4 text-sm leading-relaxed text-body-color">
+              April 2026
             </p>
           </div>
-          <span class="journey-line bg-secondary transition-all duration-500 group-hover:h-[36px]"></span>
-          <span class="journey-pin" data-pin-color="secondary"></span>
-          <span class="journey-year">2025</span>
-        </div>
 
-        <!-- Item 10 -->
-        <div class="journey-item group relative z-10 flex w-[280px] flex-shrink-0 flex-col items-center">
-          <div
-            class="journey-card journey-tail-warning relative w-full cursor-pointer rounded-xl bg-warning p-6 opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl">
-
-            <p class="text-lg font-bold leading-snug text-white">
-              PT Perisai Anak Bangsa
-            </p>
-            <p class="mb-4 text-sm leading-relaxed text-white/90">
-              11 Juli 2025
-            </p>
-          </div>
-          <span class="journey-line bg-warning transition-all duration-500 group-hover:h-[36px]"></span>
-          <span class="journey-pin" data-pin-color="warning"></span>
-          <span class="journey-year">2025</span>
-        </div>
-
-        <!-- Item 11 -->
-        <div class="journey-item group relative z-10 flex w-[280px] flex-shrink-0 flex-col items-center">
-          <div
-            class="journey-card journey-tail-warning relative w-full cursor-pointer rounded-xl bg-warning p-6 opacity-0 translate-y-6 transition-all duration-500 group-hover:-translate-y-3 group-hover:scale-[1.03] group-hover:shadow-2xl">
-
-            <p class="text-lg font-bold leading-snug text-white">
-              PT Dapoer Perisai Indonesia
-            </p>
-            <p class="mb-4 text-sm leading-relaxed text-white/90">
-              07 April 2026
-            </p>
-          </div>
-          <span class="journey-line bg-warning transition-all duration-500 group-hover:h-[36px]"></span>
-          <span class="journey-pin" data-pin-color="warning"></span>
+          <span class="journey-line bg-primary transition-all duration-500 group-hover:h-[36px]"></span>
+          <span class="journey-pin" data-pin-color="primary"></span>
           <span class="journey-year">2026</span>
         </div>
 
@@ -850,7 +760,7 @@
     </div>
     <div class="mt-2 flex items-center justify-center gap-4">
       <button type="button" id="journey-prev" aria-label="Sebelumnya"
-        class="journey-nav-btn flex h-11 w-11 items-center justify-center rounded-full border-2 border-stroke bg-white text-dark shadow-testimonial transition hover:border-primary hover:bg-primary hover:text-white dark:bg-dark-2 dark:text-white">
+        class="journey-nav-btn flex h-11 w-11 items-center justify-center rounded-full border-1 border-stroke bg-white text-dark shadow-testimonial transition hover:border-primary hover:bg-primary hover:text-white dark:bg-dark-2 dark:text-white">
         <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M11 3L5 9L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"
             stroke-linejoin="round" />
@@ -858,7 +768,7 @@
       </button>
 
       <button type="button" id="journey-next" aria-label="Selanjutnya"
-        class="journey-nav-btn flex h-11 w-11 items-center justify-center rounded-full border-2 border-stroke bg-white text-dark shadow-testimonial transition hover:border-primary hover:bg-primary hover:text-white dark:bg-dark-2 dark:text-white">
+        class="journey-nav-btn flex h-11 w-11 items-center justify-center rounded-full border-1 border-stroke bg-white text-dark shadow-testimonial transition hover:border-primary hover:bg-primary hover:text-white dark:bg-dark-2 dark:text-white">
         <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M7 3L13 9L7 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"
             stroke-linejoin="round" />
@@ -873,41 +783,23 @@
   <section id="demography" class="relative overflow-hidden bg-gray-1 pb-16 pt-20 dark:bg-dark-2 lg:pb-24 lg:pt-[80px]">
     <div class="container px-4 mx-auto">
       <div class="wow fadeInUp mx-auto mb-14 max-w-[600px] text-center" data-wow-delay=".1s">
-        <!-- <span class="mb-2 block text-lg font-semibold text-primary">
-        Our Business Area
-      </span> -->
+
         <h2 class="text-3xl font-bold leading-tight text-dark dark:text-white sm:text-[40px] sm:leading-[1.2]">
-          Coverage Area
-        </h2>
+          Coverage Area </h2>
+        <!-- <p class="bu-desc text-md mt-4 leading-relaxed text-body-color transition-all duration-300 dark:text-dark-6">
+            Mendukung perusahaan nasional dan multinasional melalui solusi terintegrasi.
+          </p> -->
       </div>
 
-      <div class="wow fadeInUp relative mx-auto max-w-[1140px]" data-wow-delay=".2s">
-        <!-- Peta dunia (dot pattern) -->
-        <img src="assets/images/mapdot.svg" alt="World map" class="w-full opacity-70 dark:opacity-40 dark:invert" />
+      <div id="attendance-map" class="attendance-map wow fadeInUp relative mx-auto" data-wow-delay=".2s">
 
-        <!-- Pin Jakarta -->
-        <div class="map-pin" style="top: 80%; left: 40%;" data-city="Jakarta">
-        </div>
+        <!-- Map -->
+        <img src="assets/images/mapdot.svg" alt="Indonesia Coverage Map"
+          class="pointer-events-none block w-full opacity-70 dark:opacity-40 dark:invert">
 
-        <!-- Pin Bandung -->
-        <div class="map-pin" style="top: 73%; left: 43%;" data-city="Bandung">
-        </div>
+        <!-- Pins generated by JavaScript -->
+        <div id="attendance-pins" class="pointer-events-none absolute inset-0"></div>
 
-        <!-- Pin Surabaya -->
-        <div class="map-pin" style="top: 75%; left: 51%;" data-city="Surabaya">
-        </div>
-
-        <!-- Pin Medan -->
-        <div class="map-pin" style="top: 34%; left: 20%;" data-city="Medan">
-        </div>
-
-        <!-- Pin Makassar -->
-        <div class="map-pin" style="top: 64%; left: 65%;" data-city="Makassar">
-        </div>
-
-        <!-- Pin Balikpapan -->
-        <div class="map-pin" style="top: 48%; left: 58%;" data-city="Balikpapan">
-        </div>
       </div>
     </div>
   </section>
@@ -953,58 +845,65 @@
         </div>
       </div>
 
-      <div class="flex flex-wrap items-center justify-center gap-0 -mx-0 xl:gap-6">
-        <a href="#" class="inline-block transition-transform duration-300 hover:scale-150">
-          <img src="./assets/images/brands/oppo.svg" alt="oppo" class="h-15 w-auto dark:hidden" />
-          <img src="./assets/images/brands/oppo-white.svg" alt="oppo" class="h-15 w-auto hidden dark:block" />
-        </a>
-        <a href="#" class="inline-block transition-transform duration-300 hover:scale-150">
-          <img src="./assets/images/brands/sicepat.svg" alt="sicepat" class="h-15 w-auto dark:hidden" />
-          <img src="./assets/images/brands/sicepat-white.svg" alt="sicepat" class="h-15 w-auto hidden dark:block" />
-        </a>
-        <a href="#" class="inline-block transition-transform duration-300 hover:scale-150">
-          <img src="./assets/images/brands/conwood.svg" alt="conwood" class="h-15 w-auto dark:hidden" />
-          <img src="./assets/images/brands/conwood-white.svg" alt="conwood" class="h-15 w-auto hidden dark:block" />
-        </a>
-        <a href="#" class="inline-block transition-transform duration-300 hover:scale-150">
-          <img src="./assets/images/brands/spx.svg" alt="spx" class="h-15 w-auto dark:hidden" />
-          <img src="./assets/images/brands/spx-white.svg" alt="spx" class="h-15 w-auto hidden dark:block" />
-        </a>
-        <a href="#" class="inline-block transition-transform duration-300 hover:scale-150">
-          <img src="./assets/images/brands/anteraja.svg" alt="anteraja" class="h-15 w-auto dark:hidden" />
-          <img src="./assets/images/brands/anteraja-white.svg" alt="anteraja" class="h-15 w-auto hidden dark:block" />
-        </a>
-        <a href="#" class="inline-block transition-transform duration-300 hover:scale-150">
-          <img src="./assets/images/brands/jnt.svg" alt="jnt" class="h-15 w-auto dark:hidden" />
-          <img src="./assets/images/brands/jnt-white.svg" alt="jnt" class="h-15 w-auto hidden dark:block" />
-        </a>
-        <a href="#" class="inline-block transition-transform duration-300 hover:scale-150">
-          <img src="./assets/images/brands/titipaja.svg" alt="titipaja" class="h-15 w-auto dark:hidden" />
-          <img src="./assets/images/brands/titipaja-white.svg" alt="titipaja" class="h-15 w-auto hidden dark:block" />
-        </a>
-        <a href="#" class="inline-block transition-transform duration-300 hover:scale-150">
-          <img src="./assets/images/brands/garudafood.svg" alt="garudafood" class="h-15 w-auto dark:hidden" />
-          <img src="./assets/images/brands/garudafood-white.svg" alt="garudafood"
-            class="h-15 w-auto hidden dark:block" />
-        </a>
-        <a href="#" class="inline-block transition-transform duration-300 hover:scale-150">
-          <img src="./assets/images/brands/mnc.svg" alt="mnc" class="h-15 w-auto dark:hidden" />
-          <img src="./assets/images/brands/mnc-white.svg" alt="mnc" class="h-15 w-auto hidden dark:block" />
-        </a>
-        <a href="#" class="inline-block transition-transform duration-300 hover:scale-150">
-          <img src="./assets/images/brands/batamindo.svg" alt="batamindo" class="h-15 w-auto dark:hidden" />
-          <img src="./assets/images/brands/batamindo-white.svg" alt="batamindo" class="h-15 w-auto hidden dark:block" />
-        </a>
-        <a href="#" class="inline-block transition-transform duration-300 hover:scale-150">
-          <img src="./assets/images/brands/lippo.svg" alt="lippo" class="h-15 w-auto dark:hidden" />
-          <img src="./assets/images/brands/lippo-white.svg" alt="lippo" class="h-15 w-auto hidden dark:block" />
-        </a>
-        <a href="#" class="inline-block transition-transform duration-300 hover:scale-150">
-          <img src="./assets/images/brands/grahatrans.svg" alt="grahatrans" class="h-15 w-auto dark:hidden" />
-          <img src="./assets/images/brands/grahatrans-white.svg" alt="grahatrans"
-            class="h-15 w-auto hidden dark:block" />
-        </a>
+      <div class="flex flex-wrap -mx-4">
+        <!-- Card 1 -->
+        <div class="w-full px-4 mb-8 sm:w-1/2 lg:w-1/4 lg:mb-0">
+          <div
+            class="wow fadeInUp group h-full rounded-3xl border border-stroke bg-white p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-pricing dark:border-dark-3 dark:bg-dark-2"
+            data-wow-delay=".15s">
+            <h4 class="mb-2 text-3xl font-bold text-dark dark:text-white">
+              <span class="counter" data-target="8">0</span><span class="text-primary">+</span>
+            </h4>
+            <p class="text-base text-body-color dark:text-dark-6">
+              Property
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="w-full px-4 mb-8 sm:w-1/2 lg:w-1/4 lg:mb-0">
+          <div
+            class="wow fadeInUp group h-full rounded-3xl border border-stroke bg-white p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-pricing dark:border-dark-3 dark:bg-dark-2"
+            data-wow-delay=".15s">
+            <h4 class="mb-2 text-3xl font-bold text-dark dark:text-white">
+              <span class="counter" data-target="57">0</span><span class="text-primary">+</span>
+            </h4>
+            <p class="text-base text-body-color dark:text-dark-6">
+              Manufaktur
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="w-full px-4 mb-8 sm:w-1/2 lg:w-1/4 lg:mb-0">
+          <div
+            class="wow fadeInUp group h-full rounded-3xl border border-stroke bg-white p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-pricing dark:border-dark-3 dark:bg-dark-2"
+            data-wow-delay=".15s">
+            <h4 class="mb-2 text-3xl font-bold text-dark dark:text-white">
+              <span class="counter" data-target="57">0</span><span class="text-primary">+</span>
+            </h4>
+            <p class="text-base text-body-color dark:text-dark-6">
+              Logistik
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="w-full px-4 sm:w-1/2 lg:w-1/4">
+          <div
+            class="wow fadeInUp group h-full rounded-3xl border border-stroke bg-white p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-pricing dark:border-dark-3 dark:bg-dark-2"
+            data-wow-delay=".15s">
+            <h4 class="mb-2 text-3xl font-bold text-dark dark:text-white">
+              <span class="counter" data-target="12">0</span><span class="text-primary">+</span>
+            </h4>
+            <p class="text-base text-body-color dark:text-dark-6">
+              Agriculture
+            </p>
+          </div>
+        </div>
       </div>
+
+
     </div>
   </section>
 
@@ -1473,6 +1372,375 @@
     );
     journeyCards.forEach((card) => journeyObserver.observe(card));
   </script>
+
+  <script>
+
+    const MAP_BOUNDS = {
+      north: 6.5,    // lat paling atas peta (sekitar Sabang/Aceh)
+      south: -11.5,  // lat paling bawah peta (sekitar Rote/NTT)
+      west: 94.5,    // long paling kiri peta (sekitar Sabang)
+      east: 141.5,   // long paling kanan peta (sekitar Merauke)
+    };
+
+    function latLongToPosition(lat, lon) {
+      const left = ((lon - MAP_BOUNDS.west) / (MAP_BOUNDS.east - MAP_BOUNDS.west)) * 100;
+      const top = ((MAP_BOUNDS.north - lat) / (MAP_BOUNDS.north - MAP_BOUNDS.south)) * 100;
+      return [top, left];
+    }
+
+    const attendanceRegions = [
+      {
+        name: "Head Office - Plaza BPJamsostek",
+        count: null,      
+        isHQ: true,        
+        coords: [
+          [-6.2245, 106.8306] 
+        ]
+      },
+      {
+        name: "Sumbagut",
+        count: 130830,
+        coords: [
+          [3.5952, 98.6722],   // Medan
+          [5.5483, 95.3238],   // Banda Aceh
+          [1.4927, 101.4372],  // Pekanbaru 
+          [0.5333, 101.4500],  // Rengat area
+        ]
+      },
+      {
+        name: "Riau",
+        count: 123,
+        coords: [
+          [0.5071, 101.4478]  // Pekanbaru
+        ]
+      },
+      {
+        name: "Sumbagsel",
+        count: 41024,
+        coords: [
+          [-2.9761, 104.7754], // Palembang
+          [-5.4292, 105.2610], // Bandar Lampung
+          [-3.7928, 102.2608], // Bengkulu
+          [-1.6101, 103.6131], // Jambi
+        ]
+      },
+      {
+        name: "Banten",
+        count: 4717,
+        coords: [
+          [-6.1783, 106.6319], // Tangerang
+          [-6.4058, 106.0640], // Serang
+        ]
+      },
+      {
+        name: "Jabodetabek",
+        count: 190677,
+        coords: [
+          [-6.2088, 106.8456], // Jakarta
+          [-6.5971, 106.8060], // Bogor
+          [-6.2349, 106.9896], // Bekasi
+          [-6.1783, 106.6319], // Tangerang
+          [-6.3019, 106.8918], // Depok
+        ]
+      },
+      {
+        name: "Jawa Barat",
+        count: 14861,
+        coords: [
+          [-6.9175, 107.6191], // Bandung
+          [-6.7320, 108.5523], // Cirebon
+        ]
+      },
+      {
+        name: "Jawa Tengah",
+        count: 4109,
+        coords: [
+          [-6.9932, 110.4203], // Semarang
+          [-7.5755, 110.8243], // Solo
+        ]
+      },
+      {
+        name: "Jawa Timur",
+        count: 63063,
+        coords: [
+          [-7.2575, 112.7521], // Surabaya
+          [-7.9666, 112.6326], // Malang
+          [-7.2504, 112.7688], // Sidoarjo
+        ]
+      },
+      {
+        name: "Bali Nusra",
+        count: 30042,
+        coords: [
+          [-8.6705, 115.2126], // Denpasar
+          [-8.5833, 116.1167], // Mataram
+          [-8.6500, 117.3667], // Bima
+        ]
+      },
+      {
+        name: "Kalimantan",
+        count: 101373,
+        coords: [
+          [-0.5029, 117.1536], // Balikpapan
+          [-0.0263, 109.3425], // Pontianak
+          [-3.3194, 114.5906], // Banjarmasin
+          [2.5489, 116.5758],  // Berau area
+        ]
+      },
+      {
+        name: "Sulawesi",
+        count: 44909,
+        coords: [
+          [-5.1477, 119.4327], // Makassar
+          [1.4748, 124.8421],  // Manado
+          [-0.8917, 119.8707], // Palu
+        ]
+      },
+      {
+        name: "Maluku",
+        count: 6936,
+        coords: [
+          [-3.6954, 128.1814], // Ambon
+          [0.7833, 127.3833],  // Ternate
+        ]
+      },
+      {
+        name: "Papua",
+        count: 7615,
+        coords: [
+          [-2.5337, 140.7181], // Jayapura
+          [-4.0483, 138.0794], // Nabire
+        ]
+      }
+    ];
+
+
+    /*
+     * ========================================
+     * ELEMENT
+     * ========================================
+     */
+
+    const map = document.getElementById("attendance-map");
+    const pinContainer = document.getElementById("attendance-pins");
+
+
+    /*
+     * ========================================
+     * FORMAT NUMBER
+     * ========================================
+     */
+
+    function formatNumber(number) {
+
+      return new Intl.NumberFormat("id-ID").format(number);
+
+    }
+
+
+    /*
+     * ========================================
+     * GET PIN SIZE
+     * ========================================
+     */
+
+    function getPinSize(count) {
+      if (count === null) {
+        return "pin-hq";
+      }
+
+      if (count >= 100000) {
+        return "pin-large";
+      }
+
+      if (count >= 30000) {
+        return "pin-medium";
+      }
+
+      return "pin-small";
+
+    }
+
+
+    /*
+     * ========================================
+     * CREATE PIN
+     * ========================================
+     */
+
+    function createPin(region, position, index) {
+      const pin = document.createElement("div");
+      const [top, left] = position;
+
+      pin.className = `attendance-pin ${getPinSize(region.count)}`.trim();
+
+      pin.style.top = `${top}%`;
+      pin.style.left = `${left}%`;
+      pin.style.animationDelay = `${index * 120}ms`;
+
+      const tooltip = document.createElement("div");
+      tooltip.className = "attendance-tooltip";
+
+      if (region.isHQ) {
+        tooltip.innerHTML = `
+          <strong>${region.name}</strong>
+          <span>Kantor Pusat</span>
+      `;
+      } else {
+        tooltip.innerHTML = `
+          <strong>${region.name}</strong>
+          <span>${formatNumber(region.count)} attendance</span>
+      `;
+      }
+
+      pin.appendChild(tooltip);
+      pinContainer.appendChild(pin);
+    }
+
+
+    /*
+     * ========================================
+     * BUILD ALL PINS
+     * ========================================
+     */
+
+    function buildPins() {
+      pinContainer.innerHTML = "";
+
+      const hqPins = [];
+      const normalPins = [];
+
+      attendanceRegions.forEach(region => {
+        region.coords.forEach(coord => {
+          const position = latLongToPosition(coord[0], coord[1]);
+          const item = { region, position };
+          (region.isHQ ? hqPins : normalPins).push(item);
+        });
+      });
+
+      const shuffledNormal = [...normalPins].sort(() => Math.random() - 0.5);
+      const allPins = [...shuffledNormal, ...hqPins]; // HQ selalu di-render terakhir
+
+      allPins.forEach((item, index) => {
+        createPin(item.region, item.position, index);
+      });
+    }
+
+
+    /*
+     * ========================================
+     * START ANIMATION
+     * ========================================
+     */
+
+    let animationStarted = false;
+
+    let animationTimeout;
+
+
+    function startAttendanceAnimation() {
+
+      if (animationStarted) {
+        return;
+      }
+
+
+      animationStarted = true;
+
+
+      buildPins();
+
+
+      /*
+       * Total animation time
+       *
+       * 59 pins × 120ms
+       * + animation duration
+       */
+      const totalPins = document.querySelectorAll(
+        ".attendance-pin"
+      ).length;
+
+
+      const animationDuration =
+        (totalPins * 120) + 1200;
+
+
+      /*
+       * Setelah semua pin muncul,
+       * tunggu sebentar lalu restart.
+       */
+      animationTimeout = setTimeout(() => {
+
+        restartAnimation();
+
+      }, animationDuration + 5000);
+
+    }
+
+
+    /*
+     * ========================================
+     * RESTART
+     * ========================================
+     */
+
+    function restartAnimation() {
+
+      animationStarted = false;
+
+
+      /*
+       * Remove old pins
+       */
+      pinContainer.innerHTML = "";
+
+
+      /*
+       * Delay kecil sebelum
+       * animation berikutnya.
+       */
+      setTimeout(() => {
+
+        startAttendanceAnimation();
+
+      }, 500);
+
+    }
+
+
+    const observer = new IntersectionObserver(
+
+      (entries) => {
+
+        entries.forEach(entry => {
+
+          if (entry.isIntersecting) {
+
+            startAttendanceAnimation();
+
+          }
+
+        });
+
+      },
+
+      {
+        threshold: 0.2
+      }
+
+    );
+
+
+    /*
+     * Observe map
+     */
+    observer.observe(map);
+
+  </script>
+
+
+
 
 </body>
 

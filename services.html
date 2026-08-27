@@ -102,12 +102,12 @@
                     <span class="nav-text">Investor</span>
                   </a>
                 </li>
-                <!-- <li class="relative group">
+                <li class="relative group">
                   <a href="career.html"
                     class="flex py-2 mx-8 text-base font-medium ud-menu-scroll text-dark group-hover:text-primary dark:text-white lg:ml-7 lg:mr-0 lg:inline-flex lg:px-0 lg:py-6 lg:text-white lg:group-hover:text-white lg:group-hover:opacity-70 xl:ml-10">
                     <span class="nav-text">Career</span>
                   </a>
-                </li> -->
+                </li>
                 <li class="relative group">
                   <a href="contact.html"
                     class="flex py-2 mx-8 text-base font-medium ud-menu-scroll text-dark group-hover:text-primary dark:text-white lg:ml-7 lg:mr-0 lg:inline-flex lg:px-0 lg:py-6 lg:text-white lg:group-hover:text-white lg:group-hover:opacity-70 xl:ml-10">
@@ -150,7 +150,7 @@
                     </clipPath>
                   </defs>
                 </svg>
-                
+
               </span>
               <span class="hidden text-white dark:block">
                 <svg class="fill-current" width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -231,8 +231,47 @@
         <div class="mb-8 w-full px-4 lg:mb-0 lg:w-1/4">
           <div class="lg:sticky lg:top-[100px]">
 
+            <!-- Mobile dropdown tab menu -->
+            <div class="mb-6 lg:hidden">
+              <button type="button" id="mobileTabToggle"
+                class="flex w-full items-center justify-between rounded-xl border border-stroke bg-white px-5 py-4 text-left dark:border-dark-3 dark:bg-dark-2">
+                <span id="mobileTabLabel" class="text-base font-semibold text-dark dark:text-white">
+                  Facility & Property Management
+                </span>
+                <svg id="mobileTabChevron"
+                  class="h-5 w-5 shrink-0 fill-dark transition-transform duration-300 dark:fill-white"
+                  viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M5.21 7.29a.75.75 0 011.06 0L10 11.02l3.73-3.73a.75.75 0 111.06 1.06l-4.26 4.26a.75.75 0 01-1.06 0L5.21 8.35a.75.75 0 010-1.06z" />
+                </svg>
+              </button>
+
+              <div id="mobileTabDropdown" class="hidden rounded-b-2xl border border-t-0 border-stroke bg-white dark:border-dark-3 dark:bg-dark-2">
+                <button type="button" data-tab-target="tab-1"
+                  class="mobile-tab-btn flex w-full items-center border-l-4 border-primary bg-primary/5 px-5 py-4 text-left text-sm font-medium text-primary">
+                  Facility & Property Management
+                </button>
+                <button type="button" data-tab-target="tab-2"
+                  class="mobile-tab-btn flex w-full items-center border-l-4 border-transparent border-t border-stroke px-5 py-4 text-left text-sm font-medium text-body-color dark:border-dark-3 dark:text-dark-6">
+                  Business Process Outsourcing (BPO & Commercial)
+                </button>
+                <button type="button" data-tab-target="tab-3"
+                  class="mobile-tab-btn flex w-full items-center border-l-4 border-transparent border-t border-stroke px-5 py-4 text-left text-sm font-medium text-body-color dark:border-dark-3 dark:text-dark-6">
+                  Human Capital & Talent Management
+                </button>
+                <button type="button" data-tab-target="tab-4"
+                  class="mobile-tab-btn flex w-full items-center border-l-4 border-transparent border-t border-stroke px-5 py-4 text-left text-sm font-medium text-body-color dark:border-dark-3 dark:text-dark-6">
+                  Logistics and Manufacture
+                </button>
+                <button type="button" data-tab-target="tab-5"
+                  class="mobile-tab-btn flex w-full items-center border-l-4 border-transparent border-t border-stroke px-5 py-4 text-left text-sm font-medium text-body-color dark:border-dark-3 dark:text-dark-6">
+                  Executive Search
+                </button>
+              </div>
+            </div>
+
             <div id="sidebar-menu"
-              class="relative flex flex-col gap-0 rounded-3xl border border-stroke bg-white p-2 dark:border-dark-3 dark:bg-dark-2">
+              class="relative hidden flex-col gap-0 rounded-3xl border border-stroke bg-white p-2 dark:border-dark-3 dark:bg-dark-2 lg:flex">
               <h4 class="mb-4 mt-4 px-4 text-sm font-bold uppercase tracking-wide text-body-color dark:text-dark-6">
                 Layanan Kami
               </h4>
@@ -303,7 +342,24 @@
                 <span>Logistics and Manufacture</span>
               </button>
 
-              
+              <button type="button" data-tab-target="tab-5"
+                class="tab-btn relative z-10 flex items-center gap-3 rounded-lg px-4 py-4 text-left text-sm font-medium leading-snug text-body-color transition-colors duration-300 hover:text-primary dark:text-dark-6 lg:pl-6">
+                <svg class="shrink-0" width="28" height="28" viewBox="0 0 40 40" fill="none"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <!-- Kepala orang -->
+                  <circle cx="16" cy="10" r="6" fill="var(--color-primary)" />
+                  <!-- Badan/bahu orang -->
+                  <path d="M4 32C4 24 9.4 18 16 18C19 18 21.7 19.2 23.7 21.2" stroke="var(--color-primary)"
+                    stroke-width="2.5" stroke-linecap="round" fill="none" />
+                  <!-- Lingkaran kaca pembesar -->
+                  <circle cx="28" cy="26" r="7" stroke="var(--color-primary)" stroke-width="2.5" fill="none" />
+                  <!-- Gagang kaca pembesar -->
+                  <path d="M33 31L38 36" stroke="var(--color-primary)" stroke-width="2.5" stroke-linecap="round" />
+                </svg>
+                <span>Executive Search</span>
+              </button>
+
+
             </div>
           </div>
         </div>
@@ -320,9 +376,10 @@
                       Facility & Property Management
                     </h2>
                     <p class="mb-10 text-base leading-relaxed text-body-color dark:text-dark-6">
-                      Solusi terpadu untuk menjaga keamanan, kebersihan, kenyamanan dan operasional properti Anda agar tetap optimal setiap saat.
+                      Solusi terpadu untuk menjaga keamanan, kebersihan, kenyamanan dan operasional properti Anda agar
+                      tetap optimal setiap saat.
                     </p>
-                      
+
                   </div>
                 </div>
 
@@ -337,7 +394,8 @@
           </div>
 
           <div id="tab-2" class="tab-panel hidden">
-            <h3 class="mb-6 text-2xl font-bold text-dark dark:text-white">Business Process Outsourcing (BPO & Commercial)</h3>
+            <h3 class="mb-6 text-2xl font-bold text-dark dark:text-white">Business Process Outsourcing (BPO &
+              Commercial)</h3>
             <p class="text-base text-body-color dark:text-dark-6">
               Coming soon...
             </p>
@@ -352,6 +410,13 @@
 
           <div id="tab-4" class="tab-panel hidden">
             <h3 class="mb-6 text-2xl font-bold text-dark dark:text-white">Logistics and Manufacture</h3>
+            <p class="text-base text-body-color dark:text-dark-6">
+              Coming soon...
+            </p>
+          </div>
+
+          <div id="tab-5" class="tab-panel hidden">
+            <h3 class="mb-6 text-2xl font-bold text-dark dark:text-white">Executive Search</h3>
             <p class="text-base text-body-color dark:text-dark-6">
               Coming soon...
             </p>
@@ -714,6 +779,54 @@
         });
       });
     });
+  </script>
+
+  <script>
+    // ==== Mobile dropdown tab menu (Services Details) ====
+    (function () {
+      const mobileToggle = document.getElementById("mobileTabToggle");
+      const mobileDropdown = document.getElementById("mobileTabDropdown");
+      const mobileChevron = document.getElementById("mobileTabChevron");
+      const mobileLabel = document.getElementById("mobileTabLabel");
+      const mobileTabBtns = document.querySelectorAll(".mobile-tab-btn");
+
+      if (!mobileToggle) return;
+
+      function closeMobileDropdown() {
+        mobileDropdown.classList.add("hidden");
+        mobileChevron.classList.remove("rotate-180");
+      }
+
+      mobileToggle.addEventListener("click", () => {
+        mobileDropdown.classList.toggle("hidden");
+        mobileChevron.classList.toggle("rotate-180");
+      });
+
+      mobileTabBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const targetId = btn.getAttribute("data-tab-target");
+
+          // Reuse tombol desktop yang sepadan supaya panel & indikator tetap sinkron
+          const desktopBtn = document.querySelector(
+            '#sidebar-menu .tab-btn[data-tab-target="' + targetId + '"]'
+          );
+          if (desktopBtn) desktopBtn.click();
+
+          mobileTabBtns.forEach((b) => {
+            const isActive = b === btn;
+            b.classList.toggle("border-primary", isActive);
+            b.classList.toggle("text-primary", isActive);
+            b.classList.toggle("bg-primary/5", isActive);
+            b.classList.toggle("border-transparent", !isActive);
+            b.classList.toggle("text-body-color", !isActive);
+            b.classList.toggle("dark:text-dark-6", !isActive);
+          });
+
+          mobileLabel.textContent = btn.textContent.trim();
+          closeMobileDropdown();
+        });
+      });
+    })();
   </script>
 </body>
 
