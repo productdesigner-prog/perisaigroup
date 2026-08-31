@@ -17,40 +17,176 @@
 <body>
 
   <!-- ====== Coming Soon Section Start ====== -->
-  <section class="flex min-h-screen items-center bg-white py-20 dark:bg-dark-2">
-    <div class="container mx-auto px-4">
+  <section class="relative z-0 flex min-h-screen items-center overflow-hidden bg-gray-1 py-20 dark:bg-dark">
+
+    <!-- Background decorative gradient blobs -->
+    <div class="pointer-events-none absolute inset-0 -z-10">
+      <div class="cs-blob cs-blob-1"></div>
+      <div class="cs-blob cs-blob-2"></div>
+      <div class="cs-blob cs-blob-3"></div>
+      <div class="cs-grid-pattern"></div>
+    </div>
+
+    <div class="container relative z-10 mx-auto px-4">
       <div class="flex flex-wrap items-center justify-center -mx-4">
         <div class="w-full px-4 text-center">
 
           <!-- Logo unit bisnis (dinamis) -->
-          <div id="unitLogoWrap" class="mx-auto mb-8 flex h-24 w-24 items-center justify-center">
-            <img id="unitLogo" src="assets/images/logo/logo-rpi.svg" alt="Logo" class="h-24 w-24" />
+          <div id="unitLogoWrap"
+            class="cs-fade-in cs-delay-1 mx-auto mb-8 flex h-36 w-36 items-center justify-center">
+            <img id="unitLogo" src="assets/images/logo/logo-rpi.svg" alt="Logo" class="cs-float h-full w-full object-contain" />
           </div>
 
-          <span class="mb-3 inline-block rounded-full bg-primary/10 px-5 py-2 text-sm font-semibold uppercase tracking-wide text-primary">
+          <span
+            class="cs-fade-in cs-delay-2 cs-pulse mb-4 inline-flex items-center gap-2 rounded-full bg-primary/10 px-5 py-2 text-sm font-semibold tracking-wide text-primary">
+            <span class="cs-dot"></span>
             Coming Soon
           </span>
 
-          <h1 id="unitName" class="mx-auto mb-5 max-w-[600px] text-2xl font-bold text-dark dark:text-white sm:text-2xl md:text-[24px] md:leading-[1.2]">
-            Nama Unit Bisnis
+          <h1 id="unitName"
+            class="cs-fade-in cs-delay-3 mx-auto mb-5 max-w-[600px] text-4xl font-bold text-dark dark:text-white sm:text-3xl md:text-[32px] md:leading-[1.2]">
+            Something Better Is Coming
           </h1>
 
-          <p id="unitDesc" class="mx-auto mb-10 max-w-[500px] text-base leading-relaxed text-body-color dark:text-dark-6">
-            Halaman ini sedang dalam pengembangan. Kami sedang menyiapkan sesuatu yang menarik untuk unit bisnis ini.
+          <p id="unitDesc"
+            class="cs-fade-in cs-delay-4 mx-auto mb-10 max-w-[600px] text-xl leading-relaxed text-body-color dark:text-dark-6">
+            We’re making a few improvements behind the scenes.This page is temporarily under maintenance, and we’ll be back soon with an improved experience.
           </p>
 
-          <a href="/business-unit"
-            class="inline-flex items-center gap-2 rounded-md bg-primary px-7 py-3 text-base font-medium text-white transition hover:bg-blue-dark">
-            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M11 3L5 9L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-            Kembali ke Business Unit
-          </a>
+          <div class="cs-fade-in cs-delay-5">
+            <a href="/business-unit"
+              class="group inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3 text-base font-medium text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-dark hover:shadow-lg">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg"
+                class="transition-transform duration-300 group-hover:-translate-x-1">
+                <path d="M11 3L5 9L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Kembali ke Business Unit
+            </a>
+          </div>
+
         </div>
       </div>
     </div>
   </section>
   <!-- ====== Coming Soon Section End ====== -->
+
+  <style>
+    /* ===== Background decorative blobs ===== */
+    .cs-blob {
+      position: absolute;
+      border-radius: 9999px;
+      filter: blur(80px);
+      opacity: 0.35;
+      animation: cs-blob-move 12s ease-in-out infinite;
+    }
+    .cs-blob-1 {
+      top: -10%;
+      left: -8%;
+      width: 420px;
+      height: 420px;
+      background: var(--color-primary);
+      animation-delay: 0s;
+    }
+    .cs-blob-2 {
+      bottom: -15%;
+      right: -8%;
+      width: 480px;
+      height: 480px;
+      background: var(--color-primary);  
+      animation-delay: 3s;
+    }
+    .cs-blob-3 {
+      top: 40%;
+      right: 20%;
+      width: 260px;
+      height: 260px;
+      background: var(--color-primary);
+      opacity: 0.15;
+      animation-delay: 6s;
+    }
+    .dark .cs-blob {
+      opacity: 0.18;
+    }
+    @keyframes cs-blob-move {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      33% { transform: translate(30px, -20px) scale(1.05); }
+      66% { transform: translate(-20px, 25px) scale(0.95); }
+    }
+
+    /* ===== Subtle grid pattern overlay ===== */
+    .cs-grid-pattern {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(color-mix(in oklab, currentColor 6%, transparent) 1px, transparent 1px),
+        linear-gradient(90deg, color-mix(in oklab, currentColor 6%, transparent) 1px, transparent 1px);
+      background-size: 48px 48px;
+      color: var(--color-dark-6);
+      mask-image: radial-gradient(circle at 50% 40%, black 0%, transparent 70%);
+    }
+
+    /* ===== Fade-in stagger animation ===== */
+    .cs-fade-in {
+      opacity: 0;
+      transform: translateY(18px);
+      animation: cs-fade-in-up 0.7s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    }
+    .cs-delay-1 { animation-delay: 0.05s; }
+    .cs-delay-2 { animation-delay: 0.2s; }
+    .cs-delay-3 { animation-delay: 0.35s; }
+    .cs-delay-4 { animation-delay: 0.5s; }
+    .cs-delay-5 { animation-delay: 0.65s; }
+
+    @keyframes cs-fade-in-up {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ===== Floating logo ===== */
+    .cs-float {
+      animation: cs-float 3.5s ease-in-out infinite;
+    }
+    @keyframes cs-float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    /* ===== Pulsing badge dot ===== */
+    .cs-dot {
+      position: relative;
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 9999px;
+      background-color: var(--color-primary);
+    }
+    .cs-dot::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: var(--color-primary);
+      animation: cs-dot-ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+    @keyframes cs-dot-ping {
+      0% { transform: scale(1); opacity: 0.6; }
+      75%, 100% { transform: scale(2.5); opacity: 0; }
+    }
+    .cs-pulse {
+      animation-name: cs-fade-in-up, cs-badge-pulse;
+      animation-duration: 0.7s, 2.4s;
+      animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1), ease-in-out;
+      animation-delay: 0.2s, 1s;
+      animation-iteration-count: 1, infinite;
+      animation-fill-mode: forwards, none;
+    }
+    @keyframes cs-badge-pulse {
+      0%, 100% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--color-primary) 20%, transparent); }
+      50% { box-shadow: 0 0 0 8px color-mix(in oklab, var(--color-primary) 0%, transparent); }
+    }
+  </style>
 
   <script>
     const unitData = {
@@ -86,8 +222,8 @@
     const unit = unitData[unitKey];
 
     if (unit) {
-      document.getElementById("unitName").textContent = unit.name;
-      document.getElementById("unitDesc").textContent = unit.desc;
+      // document.getElementById("unitName").textContent = unit.name;
+      // document.getElementById("unitDesc").textContent = unit.desc;
       document.getElementById("unitLogo").src = unit.logo;
       document.getElementById("unitLogo").alt = "Logo " + unit.name;
       document.getElementById("pageTitle").textContent = unit.name + " | Perisai Group";
