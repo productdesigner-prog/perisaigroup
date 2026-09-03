@@ -17,6 +17,32 @@
   </script>
 </head>
 
+<!-- Modal Unduh PDF -->
+<div id="pdfModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 px-4">
+  <div class="w-full max-w-sm rounded-2xl bg-white p-6 text-center shadow-lg dark:bg-dark-2">
+    <h3 class="mb-2 text-lg font-bold text-dark dark:text-white">
+      Unduh Laporan PDF
+    </h3>
+    <p class="mb-5 text-sm text-body-color dark:text-dark-6">
+      Untuk unduh PDF, harap hubungi kami melalui WhatsApp.
+    </p>
+
+    <a id="pdfWaLink" href="#" target="_blank" rel="noopener"
+      class="mb-3 inline-flex w-full items-center justify-center gap-2 rounded-full bg-green-500 px-5 py-3 text-sm font-medium text-white hover:bg-green-600">
+      <svg width="20" height="20" viewBox="0 0 24 24" class="fill-current">
+        <path
+          d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.04 3.67C14.25 3.67 16.32 4.53 17.89 6.1C19.45 7.67 20.31 9.74 20.3 11.92C20.3 16.46 16.58 20.17 12.03 20.17C10.56 20.17 9.12 19.78 7.85 19.04L7.55 18.87L4.43 19.69L5.27 16.65L5.08 16.34C4.26 15.02 3.83 13.49 3.83 11.91C3.84 7.38 7.51 3.67 12.04 3.67ZM8.53 6.85C8.36 6.85 8.09 6.91 7.86 7.16C7.64 7.41 7 8 7 9.24C7 10.48 7.88 11.68 8 11.85C8.14 12.02 9.76 14.55 12.27 15.62C14.35 16.5 14.78 16.34 15.23 16.3C15.68 16.26 16.68 15.71 16.89 15.14C17.1 14.57 17.1 14.08 17.04 13.98C16.98 13.87 16.81 13.81 16.56 13.69C16.31 13.56 15.08 12.95 14.85 12.87C14.62 12.79 14.45 12.75 14.29 13C14.13 13.25 13.65 13.81 13.5 13.98C13.36 14.15 13.21 14.17 12.96 14.05C12.71 13.92 11.9 13.65 10.94 12.79C10.19 12.13 9.68 11.3 9.54 11.05C9.4 10.8 9.53 10.67 9.65 10.55C9.77 10.43 9.9 10.24 10.03 10.09C10.15 9.94 10.2 9.83 10.28 9.66C10.36 9.49 10.32 9.34 10.26 9.22C10.2 9.1 9.69 7.86 9.46 7.35C9.26 6.9 9.05 6.87 8.87 6.86C8.72 6.85 8.55 6.85 8.53 6.85Z" />
+      </svg>
+      Chat via WhatsApp
+    </a>
+
+    <button type="button" id="pdfModalClose"
+      class="w-full rounded-full border border-stroke px-5 py-2.5 text-sm font-medium text-dark dark:border-dark-3 dark:text-white">
+      Tutup
+    </button>
+  </div>
+</div>
+
 <body>
   <!-- ====== Navbar Section Start -->
   <div class="absolute top-0 left-0 z-40 flex min-h-[80px] items-center w-full bg-transparent ud-header">
@@ -178,15 +204,15 @@
       class="absolute inset-0 hidden h-full w-full object-cover dark:block" />
 
     <!-- Overlay bawah -->
-    <div class="absolute inset-0 bg-linear-to-t from-black/80 via-black/30 to-transparent"></div>
+    <div class="absolute inset-0 bg-linear-to-t from-black/55 via-black/25 to-transparent"></div>
 
     <!-- Overlay atas -->
-    <div class="absolute inset-0 bg-linear-to-b from-black/80 via-black/30 to-transparent"></div>
+    <div class="absolute inset-0 bg-linear-to-b from-black/55 via-black/25 to-transparent"></div>
 
     <!-- Garis bawah -->
-    <div
+    <!-- <div
       class="absolute bottom-0 left-0 w-full h-px bg-linear-to-r from-stroke/0 via-stroke to-stroke/0 dark:via-dark-3">
-    </div>
+    </div> -->
 
     <!-- Konten -->
     <div class="relative z-10 w-full pt-[120px] pb-[60px] md:pt-[130px] lg:pt-[160px]">
@@ -409,71 +435,72 @@
           </div>
 
           <div id="tab-3" class="tab-panel hidden">
-  <div class="wow fadeInUp" data-wow-delay=".2s">
+            <div class="wow fadeInUp" data-wow-delay=".2s">
 
-    <!-- ============ LIST VIEW ============ -->
-    <div id="pubInfoListView">
-      <div class="mb-8 max-w-[600px]">
-        <h2
-          class="mb-2 text-3xl font-bold leading-tight text-dark dark:text-white sm:text-[36px] sm:leading-[1.2]">
-          Informasi Publik
-        </h2>
-        <p class="text-base leading-relaxed text-body-color dark:text-dark-6">
-          Keterbukaan informasi, siaran pers, dan publikasi resmi Perisai Group.
-        </p>
-      </div>
+              <!-- ============ LIST VIEW ============ -->
+              <div id="pubInfoListView">
+                <div class="mb-8 max-w-[600px]">
+                  <h2
+                    class="mb-2 text-3xl font-bold leading-tight text-dark dark:text-white sm:text-[36px] sm:leading-[1.2]">
+                    Informasi Publik
+                  </h2>
+                  <p class="text-base leading-relaxed text-body-color dark:text-dark-6">
+                    Keterbukaan informasi, siaran pers, dan publikasi resmi Perisai Group.
+                  </p>
+                </div>
 
-      <!-- Search -->
-      <div class="relative mb-5 max-w-md">
-        <input id="pubInfoSearch" type="text" placeholder="Cari artikel, kata kunci, dll."
-          class="w-full rounded-full border border-stroke bg-white px-5 py-3 pr-11 text-sm text-dark outline-none placeholder:text-body-color dark:border-dark-3 dark:bg-dark-2 dark:text-white dark:placeholder:text-dark-6" />
-        <svg class="pointer-events-none absolute right-4 top-1/2 h-4 w-4 -translate-y-1/2 text-body-color dark:text-dark-6"
-          viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M9 17A8 8 0 109 1a8 8 0 000 16zM19 19l-4.35-4.35" stroke="currentColor" stroke-width="1.7"
-            stroke-linecap="round" />
-        </svg>
-      </div>
+                <!-- Search -->
+                <div class="relative mb-5 max-w-md">
+                  <input id="pubInfoSearch" type="text" placeholder="Cari artikel, kata kunci, dll."
+                    class="w-full rounded-full border border-stroke bg-white px-5 py-3 pr-11 text-sm text-dark outline-none placeholder:text-body-color dark:border-dark-3 dark:bg-dark-2 dark:text-white dark:placeholder:text-dark-6" />
+                  <svg
+                    class="pointer-events-none absolute right-4 top-1/2 h-4 w-4 -translate-y-1/2 text-body-color dark:text-dark-6"
+                    viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9 17A8 8 0 109 1a8 8 0 000 16zM19 19l-4.35-4.35" stroke="currentColor" stroke-width="1.7"
+                      stroke-linecap="round" />
+                  </svg>
+                </div>
 
-      <!-- Filter Category -->
-      <div id="pubInfoFilters" class="mb-8 flex flex-wrap gap-2"></div>
+                <!-- Filter Category -->
+                <div id="pubInfoFilters" class="mb-8 flex flex-wrap gap-2"></div>
 
-      <!-- Article grid -->
-      <div id="pubInfoGrid" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+                <!-- Article grid -->
+                <div id="pubInfoGrid" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
 
-      <p id="pubInfoEmptyState" class="hidden py-10 text-center text-sm text-body-color dark:text-dark-6">
-        Tidak ada artikel yang sesuai dengan pencarian Anda.
-      </p>
-    </div>
+                <p id="pubInfoEmptyState" class="hidden py-10 text-center text-sm text-body-color dark:text-dark-6">
+                  Tidak ada artikel yang sesuai dengan pencarian Anda.
+                </p>
+              </div>
 
-    <!-- ============ DETAIL VIEW ============ -->
-    <div id="pubInfoDetailView" class="hidden">
-      <button type="button" id="pubInfoBackBtn"
-        class="mb-6 inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline">
-        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M12 15L7 10l5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-            stroke-linejoin="round" />
-        </svg>
-        Kembali ke daftar
-      </button>
+              <!-- ============ DETAIL VIEW ============ -->
+              <div id="pubInfoDetailView" class="hidden">
+                <button type="button" id="pubInfoBackBtn"
+                  class="mb-6 inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline">
+                  <svg width="16" height="16" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 15L7 10l5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                  Kembali ke daftar
+                </button>
 
-      <span id="pubInfoDetailCategory"
-        class="mb-3 inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary"></span>
+                <span id="pubInfoDetailCategory"
+                  class="mb-3 inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary"></span>
 
-      <h1 id="pubInfoDetailTitle"
-        class="mb-3 text-2xl font-bold leading-tight text-dark dark:text-white sm:text-3xl"></h1>
+                <h1 id="pubInfoDetailTitle"
+                  class="mb-3 text-2xl font-bold leading-tight text-dark dark:text-white sm:text-3xl"></h1>
 
-      <p id="pubInfoDetailDate" class="mb-6 text-sm text-body-color dark:text-dark-6"></p>
+                <p id="pubInfoDetailDate" class="mb-6 text-sm text-body-color dark:text-dark-6"></p>
 
-      <div class="mb-8 overflow-hidden rounded-2xl">
-        <img id="pubInfoDetailImage" src="" alt="" class="h-64 w-full object-cover sm:h-80" />
-      </div>
+                <div class="mb-8 overflow-hidden rounded-2xl">
+                  <img id="pubInfoDetailImage" src="" alt="" class="h-64 w-full object-cover sm:h-80" />
+                </div>
 
-      <div id="pubInfoDetailContent"
-        class="prose max-w-none space-y-4 text-base leading-relaxed text-body-color dark:text-dark-6"></div>
-    </div>
+                <div id="pubInfoDetailContent"
+                  class="prose max-w-none space-y-4 text-base leading-relaxed text-body-color dark:text-dark-6"></div>
+              </div>
 
-  </div>
-</div>
+            </div>
+          </div>
 
           <!-- Komposisi Pemegang Saham (default aktif) -->
           <div id="tab-4" class="tab-panel">
@@ -832,7 +859,7 @@
 
   <!-- ====== Back To Top Start -->
   <a href="javascript:void(0)"
-    class="fixed left-auto items-center justify-center hidden w-10 h-10 text-white transition duration-300 ease-in-out rounded-md shadow-md back-to-top bottom-8 right-8 z-999 bg-primary hover:bg-dark">
+    class="fixed left-auto items-center justify-center hidden w-10 h-10 text-white transition duration-300 ease-in-out rounded-full shadow-md back-to-top bottom-8 right-8 z-999 bg-primary hover:bg-dark">
     <span class="mt-[6px] h-3 w-3 rotate-45 border-l border-t border-white"></span>
   </a>
   <!-- ====== Back To Top End -->
@@ -1055,7 +1082,7 @@
         image: "./assets/images/annual-report/cover-2023.jpg",
         pdfUrl: "./assets/files/annual-report/laporan-tahunan-2023.pdf"
       }
-      
+
     ];
 
     (function () {
@@ -1085,7 +1112,7 @@
               &ldquo;${r.quote}&rdquo;
             </p>
             <hr class="mb-4 border-stroke dark:border-dark-3" />
-            <a href="${r.pdfUrl}" target="_blank" rel="noopener"
+            <a href="${r.pdfUrl}" data-download-pdf target="_blank" rel="noopener"
               class="inline-flex items-center justify-center gap-2 rounded-full border border-primary px-5 py-2 text-sm font-semibold text-primary transition hover:bg-primary hover:text-white">
               <svg width="16" height="16" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M10 2.5v10.5m0 0l-3.5-3.5M10 13l3.5-3.5M3.5 15.5h13" stroke="currentColor"
@@ -1158,120 +1185,158 @@
   </script>
 
   <script>
-  // ==== Informasi Publik: list, detail, filter kategori, search ====
-  const publicInfoArticles = [
-    {
-      slug: "keterbukaan-informasi-q3-2026",
-      title: "Keterbukaan Informasi Kinerja Kuartal III 2026",
-      category: "Keterbukaan Informasi",
-      date: "15 Agustus 2026",
-      image: "./assets/images/blog/artikel-1.jpg",
-      excerpt: "Perisai Group menyampaikan keterbukaan informasi terkait kinerja operasional dan keuangan sepanjang kuartal III 2026.",
-      content: [
-        "Perisai Group menyampaikan keterbukaan informasi terkait kinerja operasional dan keuangan sepanjang kuartal III 2026 kepada para pemegang saham dan pemangku kepentingan.",
-        "Ini adalah konten contoh (placeholder). Silakan ganti dengan isi keterbukaan informasi yang sebenarnya sebelum dipublikasikan."
-      ]
-    },
-    {
-      slug: "siaran-pers-ekspansi-layanan",
-      title: "Siaran Pers: Ekspansi Layanan Business Process Outsourcing",
-      category: "Siaran Pers",
-      date: "2 Agustus 2026",
-      image: "./assets/images/blog/artikel-2.jpg",
-      excerpt: "Perisai Group mengumumkan ekspansi layanan Business Process Outsourcing (BPO) ke beberapa wilayah baru di Indonesia.",
-      content: [
-        "Perisai Group mengumumkan ekspansi layanan Business Process Outsourcing (BPO) ke beberapa wilayah baru di Indonesia sebagai bagian dari strategi pertumbuhan jangka panjang.",
-        "Konten ini adalah contoh (placeholder) dan dapat diganti dengan siaran pers resmi perusahaan."
-      ]
-    },
-    {
-      slug: "pengumuman-rups-tahunan-2026",
-      title: "Pengumuman Rapat Umum Pemegang Saham Tahunan 2026",
-      category: "Pengumuman",
-      date: "20 Juli 2026",
-      image: "./assets/images/blog/artikel-3.jpg",
-      excerpt: "Perseroan mengundang seluruh pemegang saham untuk menghadiri Rapat Umum Pemegang Saham Tahunan yang akan diselenggarakan pada waktu yang telah ditentukan.",
-      content: [
-        "Perseroan dengan ini mengundang seluruh pemegang saham untuk menghadiri Rapat Umum Pemegang Saham Tahunan (RUPST).",
-        "Detail agenda, waktu, dan tempat pelaksanaan akan diinformasikan lebih lanjut. Konten ini adalah contoh (placeholder)."
-      ]
-    },
-    {
-      slug: "publikasi-media-liputan-csr",
-      title: "Publikasi Media: Liputan Program CSR Perisai Group",
-      category: "Publikasi",
-      date: "5 Juli 2026",
-      image: "./assets/images/blog/artikel-4.jpg",
-      excerpt: "Sejumlah media nasional meliput kegiatan tanggung jawab sosial perusahaan (CSR) yang dilaksanakan oleh Perisai Group.",
-      content: [
-        "Sejumlah media nasional meliput kegiatan tanggung jawab sosial perusahaan (CSR) yang dilaksanakan oleh Perisai Group di berbagai wilayah operasional.",
-        "Konten ini adalah contoh (placeholder), silakan lengkapi dengan tautan dan kutipan media yang sebenarnya."
-      ]
-    },
-    {
-      slug: "keterbukaan-informasi-perubahan-direksi",
-      title: "Keterbukaan Informasi: Perubahan Susunan Direksi",
-      category: "Keterbukaan Informasi",
-      date: "18 Juni 2026",
-      image: "./assets/images/blog/artikel-5.jpg",
-      excerpt: "Perseroan menyampaikan keterbukaan informasi sehubungan dengan perubahan susunan Direksi berdasarkan keputusan RUPS.",
-      content: [
-        "Perseroan menyampaikan keterbukaan informasi sehubungan dengan perubahan susunan Direksi berdasarkan keputusan Rapat Umum Pemegang Saham.",
-        "Konten ini adalah contoh (placeholder) dan perlu dilengkapi dengan detail resmi perusahaan."
-      ]
-    },
-    {
-      slug: "siaran-pers-penghargaan-perusahaan",
-      title: "Siaran Pers: Perisai Group Raih Penghargaan Perusahaan Terbaik",
-      category: "Siaran Pers",
-      date: "30 Mei 2026",
-      image: "./assets/images/blog/artikel-6.jpg",
-      excerpt: "Perisai Group menerima penghargaan sebagai salah satu perusahaan dengan pertumbuhan terbaik di sektor jasa outsourcing.",
-      content: [
-        "Perisai Group menerima penghargaan sebagai salah satu perusahaan dengan pertumbuhan terbaik di sektor jasa outsourcing pada ajang penghargaan nasional.",
-        "Konten ini adalah contoh (placeholder), silakan lengkapi dengan detail penghargaan yang sebenarnya."
-      ]
+  const WA_NUMBER = "6283199293341"; // WhatsApp: +62 831-9929-3341
+
+  const pdfModal = document.getElementById("pdfModal");
+  const pdfWaLink = document.getElementById("pdfWaLink");
+  const pdfModalClose = document.getElementById("pdfModalClose");
+
+  function openPdfModal(reportTitle) {
+    const text = reportTitle
+      ? `Halo, saya ingin mengunduh laporan "${reportTitle}".`
+      : "Halo, saya ingin mengunduh laporan PDF.";
+    pdfWaLink.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
+    pdfModal.classList.remove("hidden");
+    pdfModal.classList.add("flex");
+  }
+
+  function closePdfModal() {
+    pdfModal.classList.add("hidden");
+    pdfModal.classList.remove("flex");
+  }
+
+  document.addEventListener("click", function (e) {
+    const btn = e.target.closest("[data-download-pdf]");
+    if (btn) {
+      e.preventDefault();
+      openPdfModal(btn.dataset.reportTitle || "");
+      return;
     }
-  ];
+    if (e.target === pdfModal) closePdfModal();
+  });
 
-  (function () {
-    const listView = document.getElementById("pubInfoListView");
-    const detailView = document.getElementById("pubInfoDetailView");
-    const grid = document.getElementById("pubInfoGrid");
-    const emptyState = document.getElementById("pubInfoEmptyState");
-    const filtersWrap = document.getElementById("pubInfoFilters");
-    const searchInput = document.getElementById("pubInfoSearch");
-    const backBtn = document.getElementById("pubInfoBackBtn");
+  pdfModalClose.addEventListener("click", closePdfModal);
 
-    if (!grid) return;
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closePdfModal();
+  });
+</script>
 
-    let activeCategory = "";
+  <script>
+    // ==== Informasi Publik: list, detail, filter kategori, search ====
+    const publicInfoArticles = [
+      {
+        slug: "keterbukaan-informasi-q3-2026",
+        title: "Keterbukaan Informasi Kinerja Kuartal III 2026",
+        category: "Keterbukaan Informasi",
+        date: "15 Agustus 2026",
+        image: "./assets/images/blog/artikel-1.jpg",
+        excerpt: "Perisai Group menyampaikan keterbukaan informasi terkait kinerja operasional dan keuangan sepanjang kuartal III 2026.",
+        content: [
+          "Perisai Group menyampaikan keterbukaan informasi terkait kinerja operasional dan keuangan sepanjang kuartal III 2026 kepada para pemegang saham dan pemangku kepentingan.",
+          "Ini adalah konten contoh (placeholder). Silakan ganti dengan isi keterbukaan informasi yang sebenarnya sebelum dipublikasikan."
+        ]
+      },
+      {
+        slug: "siaran-pers-ekspansi-layanan",
+        title: "Siaran Pers: Ekspansi Layanan Business Process Outsourcing",
+        category: "Siaran Pers",
+        date: "2 Agustus 2026",
+        image: "./assets/images/blog/artikel-2.jpg",
+        excerpt: "Perisai Group mengumumkan ekspansi layanan Business Process Outsourcing (BPO) ke beberapa wilayah baru di Indonesia.",
+        content: [
+          "Perisai Group mengumumkan ekspansi layanan Business Process Outsourcing (BPO) ke beberapa wilayah baru di Indonesia sebagai bagian dari strategi pertumbuhan jangka panjang.",
+          "Konten ini adalah contoh (placeholder) dan dapat diganti dengan siaran pers resmi perusahaan."
+        ]
+      },
+      {
+        slug: "pengumuman-rups-tahunan-2026",
+        title: "Pengumuman Rapat Umum Pemegang Saham Tahunan 2026",
+        category: "Pengumuman",
+        date: "20 Juli 2026",
+        image: "./assets/images/blog/artikel-3.jpg",
+        excerpt: "Perseroan mengundang seluruh pemegang saham untuk menghadiri Rapat Umum Pemegang Saham Tahunan yang akan diselenggarakan pada waktu yang telah ditentukan.",
+        content: [
+          "Perseroan dengan ini mengundang seluruh pemegang saham untuk menghadiri Rapat Umum Pemegang Saham Tahunan (RUPST).",
+          "Detail agenda, waktu, dan tempat pelaksanaan akan diinformasikan lebih lanjut. Konten ini adalah contoh (placeholder)."
+        ]
+      },
+      {
+        slug: "publikasi-media-liputan-csr",
+        title: "Publikasi Media: Liputan Program CSR Perisai Group",
+        category: "Publikasi",
+        date: "5 Juli 2026",
+        image: "./assets/images/blog/artikel-4.jpg",
+        excerpt: "Sejumlah media nasional meliput kegiatan tanggung jawab sosial perusahaan (CSR) yang dilaksanakan oleh Perisai Group.",
+        content: [
+          "Sejumlah media nasional meliput kegiatan tanggung jawab sosial perusahaan (CSR) yang dilaksanakan oleh Perisai Group di berbagai wilayah operasional.",
+          "Konten ini adalah contoh (placeholder), silakan lengkapi dengan tautan dan kutipan media yang sebenarnya."
+        ]
+      },
+      {
+        slug: "keterbukaan-informasi-perubahan-direksi",
+        title: "Keterbukaan Informasi: Perubahan Susunan Direksi",
+        category: "Keterbukaan Informasi",
+        date: "18 Juni 2026",
+        image: "./assets/images/blog/artikel-5.jpg",
+        excerpt: "Perseroan menyampaikan keterbukaan informasi sehubungan dengan perubahan susunan Direksi berdasarkan keputusan RUPS.",
+        content: [
+          "Perseroan menyampaikan keterbukaan informasi sehubungan dengan perubahan susunan Direksi berdasarkan keputusan Rapat Umum Pemegang Saham.",
+          "Konten ini adalah contoh (placeholder) dan perlu dilengkapi dengan detail resmi perusahaan."
+        ]
+      },
+      {
+        slug: "siaran-pers-penghargaan-perusahaan",
+        title: "Siaran Pers: Perisai Group Raih Penghargaan Perusahaan Terbaik",
+        category: "Siaran Pers",
+        date: "30 Mei 2026",
+        image: "./assets/images/blog/artikel-6.jpg",
+        excerpt: "Perisai Group menerima penghargaan sebagai salah satu perusahaan dengan pertumbuhan terbaik di sektor jasa outsourcing.",
+        content: [
+          "Perisai Group menerima penghargaan sebagai salah satu perusahaan dengan pertumbuhan terbaik di sektor jasa outsourcing pada ajang penghargaan nasional.",
+          "Konten ini adalah contoh (placeholder), silakan lengkapi dengan detail penghargaan yang sebenarnya."
+        ]
+      }
+    ];
 
-    function categoryPillClass(isActive) {
-      return isActive
-        ? "rounded-full bg-primary px-4 py-2 text-sm font-medium text-white"
-        : "rounded-full border border-stroke px-4 py-2 text-sm font-medium text-body-color hover:border-primary hover:text-primary dark:border-dark-3 dark:text-dark-6";
-    }
+    (function () {
+      const listView = document.getElementById("pubInfoListView");
+      const detailView = document.getElementById("pubInfoDetailView");
+      const grid = document.getElementById("pubInfoGrid");
+      const emptyState = document.getElementById("pubInfoEmptyState");
+      const filtersWrap = document.getElementById("pubInfoFilters");
+      const searchInput = document.getElementById("pubInfoSearch");
+      const backBtn = document.getElementById("pubInfoBackBtn");
 
-    function renderFilters() {
-      const categories = [...new Set(publicInfoArticles.map((a) => a.category))];
-      let html = `<button type="button" data-category="" class="pub-info-filter-btn ${categoryPillClass(activeCategory === "")}">Semua</button>`;
-      categories.forEach((c) => {
-        html += `<button type="button" data-category="${c}" class="pub-info-filter-btn ${categoryPillClass(activeCategory === c)}">${c}</button>`;
-      });
-      filtersWrap.innerHTML = html;
+      if (!grid) return;
 
-      filtersWrap.querySelectorAll(".pub-info-filter-btn").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          activeCategory = btn.getAttribute("data-category");
-          renderFilters();
-          renderGrid();
+      let activeCategory = "";
+
+      function categoryPillClass(isActive) {
+        return isActive
+          ? "rounded-full bg-primary px-4 py-2 text-sm font-medium text-white"
+          : "rounded-full border border-stroke px-4 py-2 text-sm font-medium text-body-color hover:border-primary hover:text-primary dark:border-dark-3 dark:text-dark-6";
+      }
+
+      function renderFilters() {
+        const categories = [...new Set(publicInfoArticles.map((a) => a.category))];
+        let html = `<button type="button" data-category="" class="pub-info-filter-btn ${categoryPillClass(activeCategory === "")}">Semua</button>`;
+        categories.forEach((c) => {
+          html += `<button type="button" data-category="${c}" class="pub-info-filter-btn ${categoryPillClass(activeCategory === c)}">${c}</button>`;
         });
-      });
-    }
+        filtersWrap.innerHTML = html;
 
-    function cardHtml(a) {
-      return `
+        filtersWrap.querySelectorAll(".pub-info-filter-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            activeCategory = btn.getAttribute("data-category");
+            renderFilters();
+            renderGrid();
+          });
+        });
+      }
+
+      function cardHtml(a) {
+        return `
         <a href="javascript:void(0)" data-slug="${a.slug}"
           class="pub-info-card flex flex-col overflow-hidden rounded-2xl border border-stroke transition hover:shadow-md dark:border-dark-3">
           <div class="h-44 w-full overflow-hidden">
@@ -1297,81 +1362,81 @@
             </div>
           </div>
         </a>`;
-    }
-
-    function renderGrid() {
-      const search = (searchInput.value || "").trim().toLowerCase();
-
-      const data = publicInfoArticles.filter((a) => {
-        const matchCategory = activeCategory ? a.category === activeCategory : true;
-        const matchSearch = search
-          ? (a.title + " " + a.excerpt + " " + a.category).toLowerCase().includes(search)
-          : true;
-        return matchCategory && matchSearch;
-      });
-
-      if (data.length === 0) {
-        grid.innerHTML = "";
-        emptyState.classList.remove("hidden");
-        return;
       }
-      emptyState.classList.add("hidden");
-      grid.innerHTML = data.map(cardHtml).join("");
 
-      grid.querySelectorAll(".pub-info-card").forEach((card) => {
-        card.addEventListener("click", () => {
-          openDetail(card.getAttribute("data-slug"));
+      function renderGrid() {
+        const search = (searchInput.value || "").trim().toLowerCase();
+
+        const data = publicInfoArticles.filter((a) => {
+          const matchCategory = activeCategory ? a.category === activeCategory : true;
+          const matchSearch = search
+            ? (a.title + " " + a.excerpt + " " + a.category).toLowerCase().includes(search)
+            : true;
+          return matchCategory && matchSearch;
         });
-      });
-    }
 
-    function openDetail(slug) {
-      const article = publicInfoArticles.find((a) => a.slug === slug);
-      if (!article) return;
+        if (data.length === 0) {
+          grid.innerHTML = "";
+          emptyState.classList.remove("hidden");
+          return;
+        }
+        emptyState.classList.add("hidden");
+        grid.innerHTML = data.map(cardHtml).join("");
 
-      document.getElementById("pubInfoDetailCategory").textContent = article.category;
-      document.getElementById("pubInfoDetailTitle").textContent = article.title;
-      document.getElementById("pubInfoDetailDate").textContent = article.date;
-      document.getElementById("pubInfoDetailImage").src = article.image;
-      document.getElementById("pubInfoDetailImage").alt = article.title;
-      document.getElementById("pubInfoDetailContent").innerHTML = article.content
-        .map((p) => `<p>${p}</p>`)
-        .join("");
+        grid.querySelectorAll(".pub-info-card").forEach((card) => {
+          card.addEventListener("click", () => {
+            openDetail(card.getAttribute("data-slug"));
+          });
+        });
+      }
 
-      listView.classList.add("hidden");
-      detailView.classList.remove("hidden");
-      detailView.scrollIntoView({ behavior: "smooth", block: "start" });
+      function openDetail(slug) {
+        const article = publicInfoArticles.find((a) => a.slug === slug);
+        if (!article) return;
 
-      const url = new URL(window.location.href);
-      url.searchParams.set("artikel", slug);
-      window.history.replaceState({}, "", url);
-    }
+        document.getElementById("pubInfoDetailCategory").textContent = article.category;
+        document.getElementById("pubInfoDetailTitle").textContent = article.title;
+        document.getElementById("pubInfoDetailDate").textContent = article.date;
+        document.getElementById("pubInfoDetailImage").src = article.image;
+        document.getElementById("pubInfoDetailImage").alt = article.title;
+        document.getElementById("pubInfoDetailContent").innerHTML = article.content
+          .map((p) => `<p>${p}</p>`)
+          .join("");
 
-    function backToList() {
-      detailView.classList.add("hidden");
-      listView.classList.remove("hidden");
+        listView.classList.add("hidden");
+        detailView.classList.remove("hidden");
+        detailView.scrollIntoView({ behavior: "smooth", block: "start" });
 
-      const url = new URL(window.location.href);
-      url.searchParams.delete("artikel");
-      window.history.replaceState({}, "", url);
-    }
+        const url = new URL(window.location.href);
+        url.searchParams.set("artikel", slug);
+        window.history.replaceState({}, "", url);
+      }
 
-    backBtn.addEventListener("click", backToList);
-    searchInput.addEventListener("input", renderGrid);
+      function backToList() {
+        detailView.classList.add("hidden");
+        listView.classList.remove("hidden");
 
-    renderFilters();
-    renderGrid();
+        const url = new URL(window.location.href);
+        url.searchParams.delete("artikel");
+        window.history.replaceState({}, "", url);
+      }
 
-    // Buka langsung ke artikel jika ada ?artikel=slug di URL
-    const params = new URLSearchParams(window.location.search);
-    const articleParam = params.get("artikel");
-    if (articleParam && publicInfoArticles.some((a) => a.slug === articleParam)) {
-      const tab3Btn = document.querySelector('#sidebar-menu .tab-btn[data-tab-target="tab-3"]');
-      if (tab3Btn) tab3Btn.click();
-      openDetail(articleParam);
-    }
-  })();
-</script>
+      backBtn.addEventListener("click", backToList);
+      searchInput.addEventListener("input", renderGrid);
+
+      renderFilters();
+      renderGrid();
+
+      // Buka langsung ke artikel jika ada ?artikel=slug di URL
+      const params = new URLSearchParams(window.location.search);
+      const articleParam = params.get("artikel");
+      if (articleParam && publicInfoArticles.some((a) => a.slug === articleParam)) {
+        const tab3Btn = document.querySelector('#sidebar-menu .tab-btn[data-tab-target="tab-3"]');
+        if (tab3Btn) tab3Btn.click();
+        openDetail(articleParam);
+      }
+    })();
+  </script>
 </body>
 
 </html>
