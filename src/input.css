@@ -686,3 +686,59 @@ layer(base);
     transform: translate(-50%, -50%) scale(1);
   }
 }
+
+/* =========================
+       jOURNEY
+    ========================= */
+
+    .bu-circle {
+      cursor: pointer;
+      transform-origin: center;
+    }
+
+    .bu-circle.bu-active {
+      transform: scale(1.08);
+      box-shadow: 0 0 0 8px color-mix(in oklab, var(--color-primary) 10%, transparent), 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+      border-color: var(--color-primary) !important;
+    }
+
+    #bu-info.bu-fading {
+      opacity: 0;
+    }
+
+    .bu-diagram-col {
+      width: 100%;
+      transition: width .5s ease;
+    }
+
+    .bu-info-col {
+      width: 100%;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height .5s ease, opacity .4s ease .1s, width .5s ease;
+    }
+
+    #bu-wrap.is-open .bu-info-col {
+      max-height: 600px;
+      opacity: 1;
+    }
+
+    @media (min-width: 1024px) {
+      .bu-info-col {
+        width: 0;
+        max-height: 0;
+        /* tetap dikunci 0 saat tertutup */
+        /* align-self dihapus -> ikut items-center dari #bu-wrap */
+      }
+
+      #bu-wrap.is-open .bu-diagram-col {
+        width: 55%;
+      }
+
+      #bu-wrap.is-open .bu-info-col {
+        width: 45%;
+        max-height: 900px;
+        opacity: 1;
+      }
+    }
